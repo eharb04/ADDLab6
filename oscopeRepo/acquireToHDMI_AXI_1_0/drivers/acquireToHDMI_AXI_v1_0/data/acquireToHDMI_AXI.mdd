@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER acquireToHDMI_AXI
+	OPTION supported_peripherals = (acquireToHDMI_AXI);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = acquireToHDMI_AXI;
+END DRIVER
