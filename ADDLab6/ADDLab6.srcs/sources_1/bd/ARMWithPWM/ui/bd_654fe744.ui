@@ -1,0 +1,95 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_Layers":"/processing_system7_0_FCLK_CLK0:true|/processing_system7_0_FCLK_RESET0_N:true|/rst_ps7_0_50M_peripheral_aresetn:true|",
+   "Default View_ScaleFactor":"0.8",
+   "Default View_TopLeft":"-173,0",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeOthers":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Interfaces View_ExpandedHierarchyInLayout":"",
+   "Interfaces View_Layers":"/rst_ps7_0_50M_peripheral_aresetn:false|/processing_system7_0_FCLK_CLK0:false|/processing_system7_0_FCLK_RESET0_N:false|",
+   "Interfaces View_Layout":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 4 -x 910 -y 310 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 4 -x 910 -y 340 -defaultsOSRD
+preplace port port-id_enb_ext_0 -pg 1 -lvl 0 -x 0 -y 180 -defaultsOSRD
+preplace port port-id_pwmSignal_ext_0 -pg 1 -lvl 4 -x 910 -y 180 -defaultsOSRD
+preplace port port-id_rollOver_ext_0 -pg 1 -lvl 1 -x 50 -y 140 -defaultsOSRD -top
+preplace inst enhancedPwm_AXI_0 -pg 1 -lvl 2 -x 500 -y 320 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 230 -y 260 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 3 -x 760 -y 240 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 3 10 120n 450 -10n 860
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 1 460 90n
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 1 2 490J 0n 850
+preplace netloc processing_system7_0_DDR 1 1 3 NJ 240 620 310 N
+preplace netloc processing_system7_0_FIXED_IO 1 1 3 NJ 260 610 340 N
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 2 370J 250 630
+preplace netloc axi_smc_M00_AXI 1 1 3 390J 170 NJ 170 890
+levelinfo -pg 1 0 230 500 760 910
+pagesize -pg 1 -db -bbox -sgen -120 0 1070 380
+",
+   "Interfaces View_ScaleFactor":"0.931356",
+   "Interfaces View_TopLeft":"-112,-63",
+   "PinnedPorts":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 4 -x 1290 -y 320 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 4 -x 1290 -y 440 -defaultsOSRD
+preplace port port-id_enb_ext_0 -pg 1 -lvl 0 -x 0 -y 110 -defaultsOSRD
+preplace port port-id_pwmSignal_ext_0 -pg 1 -lvl 4 -x 1290 -y 740 -defaultsOSRD
+preplace port port-id_an7606busy_0 -pg 1 -lvl 0 -x 0 -y 140 -defaultsOSRD
+preplace port port-id_triggerCh1_0 -pg 1 -lvl 4 -x 1290 -y 20 -defaultsOSRD
+preplace port port-id_triggerCh2_0 -pg 1 -lvl 4 -x 1290 -y 180 -defaultsOSRD
+preplace port port-id_an7606convst_0 -pg 1 -lvl 4 -x 1290 -y 230 -defaultsOSRD
+preplace port port-id_an7606cs_0 -pg 1 -lvl 4 -x 1290 -y 260 -defaultsOSRD
+preplace port port-id_an7606rd_0 -pg 1 -lvl 4 -x 1290 -y 290 -defaultsOSRD
+preplace port port-id_an7606reset_0 -pg 1 -lvl 4 -x 1290 -y 410 -defaultsOSRD
+preplace port port-id_tmdsClkP_0 -pg 1 -lvl 4 -x 1290 -y 590 -defaultsOSRD
+preplace port port-id_tmdsClkN_0 -pg 1 -lvl 4 -x 1290 -y 770 -defaultsOSRD
+preplace port port-id_hdmiOen_0 -pg 1 -lvl 4 -x 1290 -y 800 -defaultsOSRD
+preplace port port-id_conversionPlusReadoutTime_0 -pg 1 -lvl 4 -x 1290 -y 350 -defaultsOSRD
+preplace port port-id_sampleTimerRollover_0 -pg 1 -lvl 4 -x 1290 -y 380 -defaultsOSRD
+preplace portBus btn_0 -pg 1 -lvl 0 -x 0 -y 170 -defaultsOSRD
+preplace portBus an7606data_0 -pg 1 -lvl 0 -x 0 -y 440 -defaultsOSRD
+preplace portBus an7606od_0 -pg 1 -lvl 4 -x 1290 -y 480 -defaultsOSRD
+preplace portBus tmdsDataP_0 -pg 1 -lvl 4 -x 1290 -y 530 -defaultsOSRD
+preplace portBus tmdsDataN_0 -pg 1 -lvl 4 -x 1290 -y 560 -defaultsOSRD
+preplace inst enhancedPwm_AXI_0 -pg 1 -lvl 2 -x 680 -y 750 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 240 -y 300 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 3 -x 1080 -y 260 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 2 -x 680 -y 130 -defaultsOSRD
+preplace inst acquireToHDMI_AXI_0 -pg 1 -lvl 2 -x 680 -y 450 -defaultsOSRD
+preplace netloc enb_ext_0_1 1 0 2 N 110 460
+preplace netloc enhancedPwm_AXI_0_pwmSignal_ext 1 2 2 NJ 740 NJ
+preplace netloc enhancedPwm_AXI_0_rollOver_ext 1 0 3 30 10 NJ 10 850
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 3 40 160 470 260 N
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 1 480 110n
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 1 2 510J 640 890
+preplace netloc btn_0_1 1 0 2 NJ 170 440
+preplace netloc an7606data_0_1 1 0 2 NJ 440 NJ
+preplace netloc an7606busy_0_1 1 0 2 NJ 140 450J
+preplace netloc acquireToHDMI_AXI_0_triggerCh1 1 2 2 860 10 1220J
+preplace netloc acquireToHDMI_AXI_0_triggerCh2 1 2 2 870 180 NJ
+preplace netloc acquireToHDMI_AXI_0_an7606convst 1 2 2 N 400 1250J
+preplace netloc acquireToHDMI_AXI_0_an7606cs 1 2 2 900 350 1230J
+preplace netloc acquireToHDMI_AXI_0_an7606rd 1 2 2 920 370 1260J
+preplace netloc acquireToHDMI_AXI_0_an7606reset 1 2 2 930 410 NJ
+preplace netloc acquireToHDMI_AXI_0_an7606od 1 2 2 N 480 NJ
+preplace netloc acquireToHDMI_AXI_0_tmdsDataP 1 2 2 880 530 NJ
+preplace netloc acquireToHDMI_AXI_0_tmdsDataN 1 2 2 870 560 NJ
+preplace netloc acquireToHDMI_AXI_0_tmdsClkP 1 2 2 N 540 1270J
+preplace netloc acquireToHDMI_AXI_0_tmdsClkN 1 2 2 860 570 1240J
+preplace netloc acquireToHDMI_AXI_0_hdmiOen 1 2 2 N 580 1210J
+preplace netloc acquireToHDMI_AXI_0_conversionPlusReadoutTime 1 2 2 NJ 360 1270J
+preplace netloc acquireToHDMI_AXI_0_sampleTimerRollover 1 2 2 NJ 380 NJ
+preplace netloc axi_smc_M00_AXI 1 1 3 500J 20 NJ 20 1210
+preplace netloc processing_system7_0_DDR 1 1 3 NJ 230 920 340 1240
+preplace netloc processing_system7_0_FIXED_IO 1 1 3 NJ 250 910 390 1270
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 2 490J 240 N
+preplace netloc axi_smc_M01_AXI 1 1 3 510 30 NJ 30 1220
+levelinfo -pg 1 0 240 680 1080 1290
+pagesize -pg 1 -db -bbox -sgen -180 0 1540 840
+"
+}
+0

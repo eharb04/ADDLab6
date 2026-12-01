@@ -1,0 +1,27 @@
+vhdl xil_defaultlib  \
+"../../../bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd" \
+"../../../bd/ARMWithPWM/ipshared/1828/src/basicBuildingBlocksVhdl_package.vhd" \
+"../../../bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd" \
+"../../../bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd" \
+"../../../bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd" \
+"../../../bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI.vhd" \
+"../../../bd/ARMWithPWM/ip/ARMWithPWM_enhancedPwm_AXI_0_0/sim/ARMWithPWM_enhancedPwm_AXI_0_0.vhd" \
+"../../../bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/sim/ARMWithPWM_rst_ps7_0_50M_0.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/scopeToHdmi_package.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_package.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_fsm.vhdl" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/genericMux4x1.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/genericRegister.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/scopeFace.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/signedCompare.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/twosToPixel.vhd" \
+"../../../bd/ARMWithPWM/ipshared/16cc/src/videoSignalGenerator.vhdl" \
+"../../../bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/sim/ARMWithPWM_acquireToHDMI_AXI_0_0.vhd" \
+"../../../bd/ARMWithPWM/sim/ARMWithPWM.vhd" \
+
+# Do not sort compile order
+nosort
