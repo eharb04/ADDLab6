@@ -1,0 +1,1328 @@
+
+*** Running vivado
+    with args -log ARMWithPWM_wrapper.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source ARMWithPWM_wrapper.tcl -notrace
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 07-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Mon Nov 30 18:06:54 2026
+# Process ID         : 3824
+# Current directory  : C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1
+# Command line       : vivado.exe -log ARMWithPWM_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source ARMWithPWM_wrapper.tcl -notrace
+# Log file           : C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1/ARMWithPWM_wrapper.vdi
+# Journal file       : C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1\vivado.jou
+# Running On         : Jimmy
+# Platform           : Windows 11
+# Operating System   : 22631
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700H
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 34014 MB
+# Swap memory        : 12529 MB
+# Total Virtual      : 46543 MB
+# Available Virtual  : 9042 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Mon Nov 30 18:06:54 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source ARMWithPWM_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 613.234 ; gain = 268.477
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/harba/Classes/DigitalDesign/lab_6/oscopeRepo/acquireToHDMI_AXI_1_0'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/harba/Classes/DigitalDesign/ipRepo/hdmi_tx_1.0'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/harba/Classes/DigitalDesign/lab_6/myRepo/enhancedPwm_AXI_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
+Command: link_design -top ARMWithPWM_wrapper -part xc7z010clg400-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.038 . Memory (MB): peak = 871.316 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 135 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc] for cell 'ARMWithPWM_i/processing_system7_0/inst'
+Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc] for cell 'ARMWithPWM_i/processing_system7_0/inst'
+Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc] for cell 'ARMWithPWM_i/axi_smc/inst/sc_ul/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-7' -to list should not be empty. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc:22]
+Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc] for cell 'ARMWithPWM_i/axi_smc/inst/sc_ul/inst'
+Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/smartconnect.xdc] for cell 'ARMWithPWM_i/axi_smc/inst'
+Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/smartconnect.xdc] for cell 'ARMWithPWM_i/axi_smc/inst'
+Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0_board.xdc] for cell 'ARMWithPWM_i/rst_ps7_0_50M/U0'
+Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0_board.xdc] for cell 'ARMWithPWM_i/rst_ps7_0_50M/U0'
+Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc] for cell 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vc/inst'
+INFO: [Timing 38-35] Done setting XDC timing constraints. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc:54]
+INFO: [Timing 38-2] Deriving generated clocks [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc:54]
+get_clocks: Time (s): cpu = 00:00:03 ; elapsed = 00:00:08 . Memory (MB): peak = 1514.789 ; gain = 509.996
+Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc] for cell 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vc/inst'
+Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc] for cell 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0'
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:1]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:2]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:5]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:6]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:8]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:9]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:10]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:11]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:12]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:13]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:15]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:16]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:18]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:19]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:21]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:22]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:24]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:25]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:29]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:30]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:32]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:33]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:35]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:36]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:38]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:39]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:41]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:42]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:45]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:46]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:47]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:48]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:49]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:50]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:52]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:53]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:54]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:55]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:56]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:57]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:58]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:59]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:60]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:61]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:62]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:63]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:64]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:65]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:66]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:67]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:68]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:69]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:70]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:71]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:72]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:73]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:74]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:75]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:76]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:77]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:78]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:79]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:80]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:81]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:82]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:83]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'PACKAGE_PIN', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:97]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+CRITICAL WARNING: [Netlist 29-160] Cannot set property 'IOSTANDARD', because the property does not exist for objects of type 'pin'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:98]
+Resolution: Modify the set_property command to apply the property on the correct object type. Since the property is being applied as a scoped constraint, ensure the proper connectivity of the object port objects can be translated into pin objects. This could be due to the insertion of IO Buffers between the top level terminal and cell pin. If the goal is to apply constraints that will migrate to top level ports it is required that IO Buffers manually be instanced.
+Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc] for cell 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0'
+Parsing XDC File [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc]
+Finished Parsing XDC File [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc]
+Parsing XDC File [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/new/ePWMConstraint.xdc]
+Finished Parsing XDC File [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/new/ePWMConstraint.xdc]
+INFO: [Project 1-1714] 3 XPM XDC files have been applied to the design.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-1687] 10 scoped IP constraints or related sub-commands were skipped due to synthesis logic optimizations usually triggered by constant connectivity or unconnected output pins. To review the skipped constraints and messages, run the command 'set_param netlist.IPMsgFiltering false' before opening the design.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1514.789 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+16 Infos, 1 Warnings, 68 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:19 . Memory (MB): peak = 1514.789 ; gain = 868.695
+Command: opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1514.789 ; gain = 0.000
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 1a81d1a92
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.215 . Memory (MB): peak = 1517.613 ; gain = 2.824
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 1a81d1a92
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2007.578 ; gain = 0.000
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 1a81d1a92
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 2007.578 ; gain = 0.000
+Phase 1 Initialization | Checksum: 1a81d1a92
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 2007.578 ; gain = 0.000
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: 1a81d1a92
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 2007.617 ; gain = 0.039
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: 1a81d1a92
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.103 . Memory (MB): peak = 2007.617 ; gain = 0.039
+
+Phase 2.3 Timing Data Collection
+Phase 2.3 Timing Data Collection | Checksum: 1a81d1a92
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.107 . Memory (MB): peak = 2007.617 ; gain = 0.039
+Phase 2 Timer Update And Timing Data Collection | Checksum: 1a81d1a92
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.109 . Memory (MB): peak = 2007.617 ; gain = 0.039
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-1566] Pulled 1 inverters resulting in an inversion of 5 pins
+INFO: [Opt 31-138] Pushed 2 inverter(s) to 2 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 290f697e7
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.212 . Memory (MB): peak = 2007.617 ; gain = 0.039
+Retarget | Checksum: 290f697e7
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 26 cells
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 5 inverter(s) to 5 load pin(s).
+Phase 4 Constant propagation | Checksum: 24ecdbab4
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.278 . Memory (MB): peak = 2007.617 ; gain = 0.039
+Constant propagation | Checksum: 24ecdbab4
+INFO: [Opt 31-389] Phase Constant propagation created 26 cells and removed 91 cells
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 5 Sweep | Checksum: 2c4ab5cc9
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.477 . Memory (MB): peak = 2007.617 ; gain = 0.039
+Sweep | Checksum: 2c4ab5cc9
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 2c4ab5cc9
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.536 . Memory (MB): peak = 2007.617 ; gain = 0.039
+BUFG optimization | Checksum: 2c4ab5cc9
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 2c4ab5cc9
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.552 . Memory (MB): peak = 2007.617 ; gain = 0.039
+Shift Register Optimization | Checksum: 2c4ab5cc9
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 2c4ab5cc9
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.582 . Memory (MB): peak = 2007.617 ; gain = 0.039
+Post Processing Netlist | Checksum: 2c4ab5cc9
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 2518d22ac
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.727 . Memory (MB): peak = 2007.617 ; gain = 0.039
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 2518d22ac
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.741 . Memory (MB): peak = 2007.617 ; gain = 0.039
+Phase 9 Finalization | Checksum: 2518d22ac
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.743 . Memory (MB): peak = 2007.617 ; gain = 0.039
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |              26  |                                              0  |
+|  Constant propagation         |              26  |              91  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 2518d22ac
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.747 . Memory (MB): peak = 2007.617 ; gain = 0.039
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 2 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 2 WE to EN ports
+Number of BRAM Ports augmented: 2 newly gated: 2 Total Ports: 4
+Ending PowerOpt Patch Enables Task | Checksum: 28269785b
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Ending Power Optimization Task | Checksum: 28269785b
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 28269785b
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+43 Infos, 1 Warnings, 68 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:05 ; elapsed = 00:00:09 . Memory (MB): peak = 2007.617 ; gain = 492.828
+INFO: [Vivado 12-24828] Executing command : report_drc -file ARMWithPWM_wrapper_drc_opted.rpt -pb ARMWithPWM_wrapper_drc_opted.pb -rpx ARMWithPWM_wrapper_drc_opted.rpx
+Command: report_drc -file ARMWithPWM_wrapper_drc_opted.rpt -pb ARMWithPWM_wrapper_drc_opted.pb -rpx ARMWithPWM_wrapper_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1/ARMWithPWM_wrapper_drc_opted.rpt.
+report_drc completed successfully
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Writing XDEF routing.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.033 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.038 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.083 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1/ARMWithPWM_wrapper_opt.dcp' has been generated.
+Command: place_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 210486c11
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 10fe7f073
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.644 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 151a904f8
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 151a904f8
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 151a904f8
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: 1ad0491b2
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 14c4a629b
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 102a753ad
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 2.4 Global Place Phase1
+Phase 2.4 Global Place Phase1 | Checksum: 1dd1217f2
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 2.5 Global Place Phase2
+
+Phase 2.5.1 UpdateTiming Before Physical Synthesis
+Phase 2.5.1 UpdateTiming Before Physical Synthesis | Checksum: 12be6b941
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 2.5.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 0 LUTNM shape to break, 48 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 0, two critical 0, total 0, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 20 nets or LUTs. Breaked 0 LUT, combined 20 existing LUTs and moved 0 existing LUT
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1123] No candidate cells found for Shift Register to Pipeline optimization
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1401] No candidate cells found for Shift Register optimization.
+INFO: [Physopt 32-677] No candidate cells for Shift Register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-526] No candidate cells for BRAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |            0  |             20  |                    20  |           0  |           1  |  00:00:00  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |            0  |             20  |                    20  |           0  |           9  |  00:00:00  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.5.2 Physical Synthesis In Placer | Checksum: 1930f1268
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 2.5 Global Place Phase2 | Checksum: 1a513663d
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 2 Global Placement | Checksum: 1a513663d
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 17c8d8ece
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 289c28542
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 2b68ed830
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 1eb343f81
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3.5 Fast Optimization
+Phase 3.5 Fast Optimization | Checksum: 1fa518d7a
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3.6 Small Shape Detail Placement
+Phase 3.6 Small Shape Detail Placement | Checksum: 25aaad937
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3.7 Re-assign LUT pins
+Phase 3.7 Re-assign LUT pins | Checksum: 292f83de2
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3.8 Pipeline Register Optimization
+Phase 3.8 Pipeline Register Optimization | Checksum: 1fa46806d
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3.9 Fast Optimization
+Phase 3.9 Fast Optimization | Checksum: 259556000
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:11 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 3 Detail Placement | Checksum: 259556000
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:11 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 266a01ddb
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-15.228 | TNS=-536.351 |
+Phase 1 Physical Synthesis Initialization | Checksum: 212c5add3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.071 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: 237ffaa0e
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.083 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 4.1.1.1 BUFG Insertion | Checksum: 266a01ddb
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:11 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=-14.245. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 22b68cc95
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:26 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:26 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 4.1 Post Commit Optimization | Checksum: 22b68cc95
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:26 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 22b68cc95
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:26 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                1x1|                1x1|
+|___________|___________________|___________________|
+|      South|                1x1|                1x1|
+|___________|___________________|___________________|
+|       East|                1x1|                1x1|
+|___________|___________________|___________________|
+|       West|                1x1|                1x1|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 22b68cc95
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:26 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 4.3 Placer Reporting | Checksum: 22b68cc95
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:26 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:26 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 279373bab
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:26 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Ending Placer Task | Checksum: 1cc3b9ddc
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:26 . Memory (MB): peak = 2007.617 ; gain = 0.000
+83 Infos, 1 Warnings, 68 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:29 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Vivado 12-24838] Running report commands "report_control_sets, report_io, report_utilization" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_io -file ARMWithPWM_wrapper_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.166 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_control_sets -verbose -file ARMWithPWM_wrapper_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_utilization -file ARMWithPWM_wrapper_utilization_placed.rpt -pb ARMWithPWM_wrapper_utilization_placed.pb
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Writing XDEF routing.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.122 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.191 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1/ARMWithPWM_wrapper_placed.dcp' has been generated.
+Command: phys_opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.419 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Vivado_Tcl 4-1435] PhysOpt_Tcl_Interface Runtime Before Starting Physical Synthesis Task | CPU: 0.00s |  WALL: 0.45s
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-14.245 | TNS=-533.296 |
+Phase 1 Physical Synthesis Initialization | Checksum: 1b60e3441
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.303 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-14.245 | TNS=-533.296 |
+
+Phase 2 DSP Register Optimization
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Phase 2 DSP Register Optimization | Checksum: 1b60e3441
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.315 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-14.245 | TNS=-533.296 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/red[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/pixelVert_reg[8]_0. Critical path length was reduced through logic transformation on cell ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_1_comp.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-14.180 | TNS=-533.239 |
+INFO: [Physopt 32-710] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/pixelVert_reg[8]_0. Critical path length was reduced through logic transformation on cell ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_1_comp_1.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-14.114 | TNS=-532.985 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/blue[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N. Critical path length was reduced through logic transformation on cell ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/blue[0]_i_1_comp.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-14.105 | TNS=-532.938 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/green[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-134] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_4_n_0. Rewiring did not optimize the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_13_n_0. Critical path length was reduced through logic transformation on cell ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_13_comp.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_24_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-14.061 | TNS=-532.796 |
+INFO: [Physopt 32-710] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N. Critical path length was reduced through logic transformation on cell ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/blue[0]_i_1_comp_1.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-14.012 | TNS=-532.712 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_26_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/pixelVert_reg[9][0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 26 pins.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/pixelVert_reg[9]_0[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.996 | TNS=-532.680 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/pixelVert_reg[9]_0[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_1.  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/i__carry__0_i_11
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_1. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.987 | TNS=-532.651 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_12_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_20_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/pixelVert_reg[9]_2[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/p_1_out_inferred__11/i__carry__0_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/pixelVert_reg[7]_2[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-134] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_5. Rewiring did not optimize the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 12 pins.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_5. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.976 | TNS=-532.641 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/i__carry__1_i_3__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-134] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_3. Rewiring did not optimize the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 12 pins.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_3. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.966 | TNS=-532.590 |
+INFO: [Physopt 32-134] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_5. Rewiring did not optimize the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/RESIZE[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/lDadR4dsP_dspDelayedAccum1_carry_i_7_n_0.  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/lDadR4dsP_dspDelayedAccum1_carry_i_7
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/lDadR4dsP_dspDelayedAccum1_carry_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.955 | TNS=-532.558 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/lDadR4dsP_dspDelayedAccum1_carry_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/ARG__0[16]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/slv_reg0[15]. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/slv_reg0[15]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-532.545 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/slv_reg0[15]_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[2].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/dout_reg[2]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-531.533 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[9].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/dout_reg[9]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[9]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-530.520 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[2].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/dout_reg[2]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-529.524 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[6].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/dout_reg[6]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[6]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-528.485 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[8].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/dout_reg[8]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-527.489 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[9].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/dout_reg[9]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[9]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-526.452 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[5].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/dout_reg[5]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[5]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-525.435 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[0].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/dout_reg[0]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-524.434 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[1].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/dout_reg[1]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-523.514 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[4].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/dout_reg[4]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-522.592 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[5].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/dout_reg[5]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[5]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-521.671 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[0].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/dout_reg[0]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-520.761 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[1].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/dout_reg[1]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-519.851 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[4].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/dout_reg[4]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-518.941 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[8].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/dout_reg[8]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-518.031 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt[4].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt_reg[4]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-517.156 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt[2].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt_reg[2]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt[2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-516.285 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[1].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/dout_reg[1]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-515.415 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[3].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/dout_reg[3]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-514.544 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[4].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/dout_reg[4]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-513.674 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[5].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/dout_reg[5]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[5]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-512.804 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[9].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/dout_reg[9]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[9]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-511.943 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt[4].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt_reg[4]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-511.092 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[0].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/dout_reg[0]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-510.248 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[2].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/dout_reg[2]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-509.407 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[7].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/dout_reg[7]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-508.564 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[6].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/dout_reg[6]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/Q[6]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-507.726 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt[3].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt_reg[3]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-506.907 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[8].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/dout_reg[8]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-506.134 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt[1].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt_reg[1]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-505.518 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt[2].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt_reg[2]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt[2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-504.903 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt[3].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt_reg[3]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/cnt[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-504.288 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[3].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/dout_reg[3]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-503.805 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[6].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/dout_reg[6]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[6]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-503.322 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[7].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/dout_reg[7]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encb/Q[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-502.839 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[4].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt_reg[4]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-502.488 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[2].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt_reg[2]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-502.174 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[3].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt_reg[3]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-501.860 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[3].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/dout_reg[3]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-501.546 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[7].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/dout_reg[7]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/Q[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-501.232 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[1].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt_reg[1]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-500.923 |
+INFO: [Physopt 32-663] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt[1].  Re-placed instance ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt_reg[1]
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/cnt[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-500.752 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-571] Net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/AR[0] was not replicated.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/AR[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net ARMWithPWM_i/rst_ps7_0_50M/U0/peripheral_aresetn[0]. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/rst_ps7_0_50M/U0/peripheral_aresetn[0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-500.555 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/rst_ps7_0_50M/U0/peripheral_aresetn[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/green[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_12_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_20_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/pixelVert_reg[9]_2[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/pixelVert_reg[7]_2[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_5. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/RESIZE[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/lDadR4dsP_dspDelayedAccum1_carry_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/ARG__0[16]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/slv_reg0[15]_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/AR[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/rst_ps7_0_50M/U0/peripheral_aresetn[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-500.555 |
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 3 Critical Path Optimization | Checksum: 1b60e3441
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 4 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.951 | TNS=-500.555 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/green[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N_0. Critical path length was reduced through logic transformation on cell ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/green[0]_i_1_comp.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.946 | TNS=-500.550 |
+INFO: [Physopt 32-710] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N_0. Critical path length was reduced through logic transformation on cell ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/green[0]_i_1_comp_1.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.931 | TNS=-500.534 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/i__carry__1_i_3__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-134] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_3. Rewiring did not optimize the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_3. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/RESIZE[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/lDadR4dsP_dspDelayedAccum1_carry_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 21 pins.
+INFO: [Physopt 32-735] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.900 | TNS=-500.499 |
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/blue[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/ARG__0[16]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/slv_reg0[15]_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-571] Net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/AR[0] was not replicated.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/AR[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/rst_ps7_0_50M/U0/peripheral_aresetn[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/blue[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/red[0]_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/i__carry__1_i_3__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/ARG_3. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/RESIZE[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/lDadR4dsP_dspDelayedAccum1_carry_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vsg/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/ARG__0[16]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/slv_reg0[15]_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encg/cnt[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/encr/AR[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net ARMWithPWM_i/rst_ps7_0_50M/U0/peripheral_aresetn[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-13.900 | TNS=-500.499 |
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 4 Critical Path Optimization | Checksum: 1b60e3441
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Physopt 32-603] Post Physical Optimization Timing Summary | WNS=-13.900 | TNS=-500.499 |
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization   |  WNS Gain (ns)  |  TNS Gain (ns)  |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  DSP Register   |          0.000  |          0.000  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Critical Path  |          0.345  |         32.798  |            2  |              0  |                    57  |           0  |           2  |  00:00:10  |
+|  Total          |          0.345  |         32.798  |            2  |              0  |                    57  |           0  |           3  |  00:00:10  |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Ending Physical Synthesis Task | Checksum: 21af7ad90
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+350 Infos, 1 Warnings, 68 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+phys_opt_design: Time (s): cpu = 00:00:02 ; elapsed = 00:00:11 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Writing XDEF routing.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.044 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.121 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.197 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1/ARMWithPWM_wrapper_physopt.dcp' has been generated.
+Command: route_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 2 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: 3839b899 ConstDB: 0 ShapeSum: 8cda4a98 RouteDB: 6998572b
+Post Restoration Checksum: NetGraph: 3ec8ccf4 | NumContArr: cdce7fb9 | Constraints: c2a8fa9d | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 291e941e7
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:18 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 291e941e7
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:18 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 291e941e7
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:18 . Memory (MB): peak = 2007.617 ; gain = 0.000
+ Number of Nodes with overlaps = 0
+
+Phase 2.3 Update Timing
+Phase 2.3 Update Timing | Checksum: 2ead8ae04
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:19 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-13.606| TNS=-488.741| WHS=-0.625 | THS=-44.883|
+
+
+Phase 2.4 Soft Constraint Pins - Fast Budgeting
+Phase 2.4 Soft Constraint Pins - Fast Budgeting | Checksum: 1fe3d9256
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:20 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 2521
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 2521
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 2d0305609
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:20 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 2d0305609
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:20 . Memory (MB): peak = 2007.617 ; gain = 0.000
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 2979ad460
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:20 . Memory (MB): peak = 2007.617 ; gain = 0.000
+Phase 4 Initial Routing | Checksum: 2979ad460
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:20 . Memory (MB): peak = 2007.617 ; gain = 0.000
+INFO: [Route 35-580] Design has 59 pins with tight setup and hold constraints.
+
+The top 5 pins with tight setup and hold constraints:
+
++====================+===================+================================================================================================================================================+
+| Launch Setup Clock | Launch Hold Clock | Pin                                                                                                                                            |
++====================+===================+================================================================================================================================================+
+| clk_fpga_0         | clk_fpga_0        | ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/green_reg[0]/D                     |
+| clk_fpga_0         | clk_fpga_0        | ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/sf/blue_reg[0]/D                      |
+| clk_fpga_0         | clk_fpga_0        | ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/serial_b/oserdes_s/RST |
+| clk_fpga_0         | clk_fpga_0        | ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/serial_b/oserdes_m/RST |
+| clk_fpga_0         | clk_fpga_0        | ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst/inst/serial_g/oserdes_s/RST |
++--------------------+-------------------+------------------------------------------------------------------------------------------------------------------------------------------------+
+
+File with complete list of pins: tight_setup_hold_pins.txt
+
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 298
+ Number of Nodes with overlaps = 65
+ Number of Nodes with overlaps = 26
+ Number of Nodes with overlaps = 21
+ Number of Nodes with overlaps = 3
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-15.082| TNS=-621.955| WHS=N/A    | THS=N/A    |
+
+Phase 5.1 Global Iteration 0 | Checksum: 1eb9ae4e5
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:50 . Memory (MB): peak = 2920.031 ; gain = 912.414
+
+Phase 5.2 Global Iteration 1
+ Number of Nodes with overlaps = 78
+ Number of Nodes with overlaps = 6
+ Number of Nodes with overlaps = 13
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-15.259| TNS=-610.701| WHS=N/A    | THS=N/A    |
+
+Phase 5.2 Global Iteration 1 | Checksum: 1d9d81df1
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:56 . Memory (MB): peak = 2920.031 ; gain = 912.414
+Phase 5 Rip-up And Reroute | Checksum: 1d9d81df1
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:56 . Memory (MB): peak = 2920.031 ; gain = 912.414
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 2416cdc6b
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:56 . Memory (MB): peak = 2920.031 ; gain = 912.414
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-15.082| TNS=-621.955| WHS=N/A    | THS=N/A    |
+
+ Number of Nodes with overlaps = 0
+Phase 6.1 Delay CleanUp | Checksum: 2698afafc
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:56 . Memory (MB): peak = 2920.031 ; gain = 912.414
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 2698afafc
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:56 . Memory (MB): peak = 2920.031 ; gain = 912.414
+Phase 6 Delay and Skew Optimization | Checksum: 2698afafc
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:56 . Memory (MB): peak = 2920.031 ; gain = 912.414
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-14.904| TNS=-621.421| WHS=0.053  | THS=0.000  |
+
+Phase 7.1 Hold Fix Iter | Checksum: 1e5e707f0
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:56 . Memory (MB): peak = 2920.031 ; gain = 912.414
+Phase 7 Post Hold Fix | Checksum: 1e5e707f0
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:56 . Memory (MB): peak = 2920.031 ; gain = 912.414
+
+Phase 8 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 1.13795 %
+  Global Horizontal Routing Utilization  = 1.77688 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+
+--GLOBAL Congestion:
+Utilization threshold used for congestion level computation: 0.85
+Congestion Report
+North Dir 1x1 Area, Max Cong = 36.036%, No Congested Regions.
+South Dir 1x1 Area, Max Cong = 33.3333%, No Congested Regions.
+East Dir 1x1 Area, Max Cong = 61.7647%, No Congested Regions.
+West Dir 1x1 Area, Max Cong = 35.2941%, No Congested Regions.
+
+------------------------------
+Reporting congestion hotspots
+------------------------------
+Direction: North
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: South
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: East
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: West
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+
+Phase 8 Route finalize | Checksum: 1e5e707f0
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:57 . Memory (MB): peak = 2920.031 ; gain = 912.414
+
+Phase 9 Verifying routed nets
+
+ Verification completed successfully
+Phase 9 Verifying routed nets | Checksum: 1e5e707f0
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:57 . Memory (MB): peak = 2920.031 ; gain = 912.414
+
+Phase 10 Depositing Routes
+Phase 10 Depositing Routes | Checksum: 1a772f50c
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:57 . Memory (MB): peak = 2920.031 ; gain = 912.414
+
+Phase 11 Post Process Routing
+Phase 11 Post Process Routing | Checksum: 1a772f50c
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:57 . Memory (MB): peak = 2920.031 ; gain = 912.414
+
+Phase 12 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=-14.904| TNS=-621.421| WHS=0.053  | THS=0.000  |
+
+WARNING: [Route 35-328] Router estimated timing not met.
+Resolution: For a complete and accurate timing signoff, report_timing_summary must be run after route_design. Alternatively, route_design can be run with the -timing_summary option to enable a complete timing signoff at the end of route_design.
+Phase 12 Post Router Timing | Checksum: 1a772f50c
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:57 . Memory (MB): peak = 2920.031 ; gain = 912.414
+Total Elapsed time in route_design: 56.883 secs
+
+Phase 13 Post-Route Event Processing
+Phase 13 Post-Route Event Processing | Checksum: 1be5f7d83
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:57 . Memory (MB): peak = 2920.031 ; gain = 912.414
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 1be5f7d83
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:57 . Memory (MB): peak = 2920.031 ; gain = 912.414
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+366 Infos, 2 Warnings, 68 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:57 . Memory (MB): peak = 2920.031 ; gain = 912.414
+INFO: [Vivado 12-24828] Executing command : report_drc -file ARMWithPWM_wrapper_drc_routed.rpt -pb ARMWithPWM_wrapper_drc_routed.pb -rpx ARMWithPWM_wrapper_drc_routed.rpx
+Command: report_drc -file ARMWithPWM_wrapper_drc_routed.rpt -pb ARMWithPWM_wrapper_drc_routed.pb -rpx ARMWithPWM_wrapper_drc_routed.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1/ARMWithPWM_wrapper_drc_routed.rpt.
+report_drc completed successfully
+INFO: [Vivado 12-24828] Executing command : report_methodology -file ARMWithPWM_wrapper_methodology_drc_routed.rpt -pb ARMWithPWM_wrapper_methodology_drc_routed.pb -rpx ARMWithPWM_wrapper_methodology_drc_routed.rpx
+Command: report_methodology -file ARMWithPWM_wrapper_methodology_drc_routed.rpt -pb ARMWithPWM_wrapper_methodology_drc_routed.pb -rpx ARMWithPWM_wrapper_methodology_drc_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 2 threads
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1/ARMWithPWM_wrapper_methodology_drc_routed.rpt.
+report_methodology completed successfully
+INFO: [Vivado 12-24828] Executing command : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file ARMWithPWM_wrapper_timing_summary_routed.rpt -pb ARMWithPWM_wrapper_timing_summary_routed.pb -rpx ARMWithPWM_wrapper_timing_summary_routed.rpx -warn_on_violation 
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+INFO: [Vivado 12-24838] Running report commands "report_incremental_reuse, report_route_status" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_incremental_reuse -file ARMWithPWM_wrapper_incremental_reuse_routed.rpt
+INFO: [Vivado_Tcl 4-1062] Incremental flow is disabled. No incremental reuse Info to report.
+INFO: [Vivado 12-24828] Executing command : report_route_status -file ARMWithPWM_wrapper_route_status.rpt -pb ARMWithPWM_wrapper_route_status.pb
+INFO: [Vivado 12-24828] Executing command : report_power -file ARMWithPWM_wrapper_power_routed.rpt -pb ARMWithPWM_wrapper_power_summary_routed.pb -rpx ARMWithPWM_wrapper_power_routed.rpx
+Command: report_power -file ARMWithPWM_wrapper_power_routed.rpt -pb ARMWithPWM_wrapper_power_summary_routed.pb -rpx ARMWithPWM_wrapper_power_routed.rpx
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+383 Infos, 2 Warnings, 69 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+INFO: [Vivado 12-24828] Executing command : report_clock_utilization -file ARMWithPWM_wrapper_clock_utilization_routed.rpt
+INFO: [Vivado 12-24828] Executing command : report_bus_skew -warn_on_violation -file ARMWithPWM_wrapper_bus_skew_routed.rpt -pb ARMWithPWM_wrapper_bus_skew_routed.pb -rpx ARMWithPWM_wrapper_bus_skew_routed.rpx
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+generate_parallel_reports: Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 2920.031 ; gain = 0.000
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2920.031 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2920.031 ; gain = 0.000
+Writing XDEF routing.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 2920.031 ; gain = 0.000
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.098 . Memory (MB): peak = 2920.031 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.106 . Memory (MB): peak = 2920.031 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2920.031 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2920.031 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.240 . Memory (MB): peak = 2920.031 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1/ARMWithPWM_wrapper_routed.dcp' has been generated.
+Command: write_bitstream -force ARMWithPWM_wrapper.bit
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado 12-3199] DRC finished with 0 Errors
+INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
+Integrating Hard IP ELF/MEM with the PDI.
+INFO: [Designutils 20-2272] Running write_bitstream with 2 threads.
+Initializing bitstream generation complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2920.031 ; gain = 0.000
+Loading data files...
+Loading site data...
+Loading route data...
+Processing options...
+Creating bitmap...
+Creating bitstream...
+Writing bitstream ./ARMWithPWM_wrapper.bit...
+Generate Bitstream complete. Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2920.031 ; gain = 0.000
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+397 Infos, 2 Warnings, 69 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:00:12 ; elapsed = 00:00:23 . Memory (MB): peak = 2920.031 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 18:09:59 2026...
