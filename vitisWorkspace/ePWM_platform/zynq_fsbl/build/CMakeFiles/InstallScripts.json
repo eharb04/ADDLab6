@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"C:/Users/harba/Classes/DigitalDesign/lab_5/vitisWorkspace/ePWM_platform/zynq_fsbl/build/cmake_install.cmake"
+		"C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/vitisWorkspace/ePWM_platform/zynq_fsbl/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

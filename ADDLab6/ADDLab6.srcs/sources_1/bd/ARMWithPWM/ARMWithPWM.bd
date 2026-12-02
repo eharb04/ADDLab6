@@ -2054,8 +2054,8 @@
         "has_run_ip_tcl": "true"
       },
       "acquireToHDMI_AXI_0": {
-        "vlnv": "xilinx.com:user:acquireToHDMI_AXI:1.0",
-        "ip_revision": "2",
+        "vlnv": "xilinx.com:user:acquireToHDMI_AXI:1.1",
+        "ip_revision": "1",
         "xci_name": "ARMWithPWM_acquireToHDMI_AXI_0_0",
         "xci_path": "ip\\ARMWithPWM_acquireToHDMI_AXI_0_0\\ARMWithPWM_acquireToHDMI_AXI_0_0.xci",
         "inst_hier_path": "acquireToHDMI_AXI_0",
@@ -2221,8 +2221,8 @@
           "processing_system7_0/M_AXI_GP0_ACLK",
           "axi_smc/aclk",
           "rst_ps7_0_50M/slowest_sync_clk",
-          "acquireToHDMI_AXI_0/s00_axi_aclk",
-          "enhancedPwm_AXI_0/s00_axi_aclk"
+          "enhancedPwm_AXI_0/s00_axi_aclk",
+          "acquireToHDMI_AXI_0/s00_axi_aclk"
         ]
       },
       "processing_system7_0_FCLK_RESET0_N": {
@@ -2235,8 +2235,8 @@
         "ports": [
           "rst_ps7_0_50M/peripheral_aresetn",
           "axi_smc/aresetn",
-          "acquireToHDMI_AXI_0/s00_axi_aresetn",
-          "enhancedPwm_AXI_0/s00_axi_aresetn"
+          "enhancedPwm_AXI_0/s00_axi_aresetn",
+          "acquireToHDMI_AXI_0/s00_axi_aresetn"
         ]
       }
     },

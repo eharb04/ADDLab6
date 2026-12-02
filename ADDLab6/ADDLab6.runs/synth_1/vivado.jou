@@ -3,22 +3,22 @@
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Mon Nov 30 18:04:26 2026
-# Process ID         : 47152
-# Current directory  : C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1
+# Start of session at: Wed Dec  2 14:01:32 2026
+# Process ID         : 49340
+# Current directory  : C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1
 # Command line       : vivado.exe -log ARMWithPWM_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ARMWithPWM_wrapper.tcl
-# Log file           : C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1/ARMWithPWM_wrapper.vds
-# Journal file       : C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1\vivado.jou
-# Running On         : Jimmy
+# Log file           : C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1/ARMWithPWM_wrapper.vds
+# Journal file       : C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1\vivado.jou
+# Running On         : ECO_Laptop
 # Platform           : Windows 11
-# Operating System   : 22631
-# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700H
-# CPU Frequency      : 2688 MHz
-# CPU Physical cores : 14
-# CPU Logical cores  : 20
+# Operating System   : 26200
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13620H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
 # Host memory        : 34014 MB
-# Swap memory        : 12529 MB
-# Total Virtual      : 46543 MB
-# Available Virtual  : 9030 MB
+# Swap memory        : 11811 MB
+# Total Virtual      : 45825 MB
+# Available Virtual  : 10276 MB
 #-----------------------------------------------------------
 source ARMWithPWM_wrapper.tcl -notrace

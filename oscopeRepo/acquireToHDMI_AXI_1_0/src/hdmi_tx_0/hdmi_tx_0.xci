@@ -5,7 +5,7 @@
     "cell_name": "acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/hdmi_inst",
     "component_reference": "realdigital.org:realdigital:hdmi_tx:1.0",
     "ip_revision": "2",
-    "gen_directory": "c:/users/harba/classes/digitaldesign/lab_6/addlab6/addlab6/addlab5.tmp/acquiretohdmi_axi_v1_0_project/acquireToHDMI_AXI_v1_0_project.gen/sources_1/ip/hdmi_tx_0",
+    "gen_directory": "c:/users/ethan/desktop/add/labs/addlab6/addlab6/addlab6.tmp/acquiretohdmi_axi_v1_0_project/acquireToHDMI_AXI_v1_0_project.gen/sources_1/ip/hdmi_tx_0",
     "parameters": {
       "component_parameters": {
         "MODE": [ { "value": "HDMI", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
@@ -37,7 +37,7 @@
         "IPCONTEXT": [ { "value": "IP_Flow" } ],
         "IPREVISION": [ { "value": "2" } ],
         "MANAGED": [ { "value": "TRUE" } ],
-        "OUTPUTDIR": [ { "value": "c:/users/harba/classes/digitaldesign/lab_6/addlab6/addlab6/addlab5.tmp/acquiretohdmi_axi_v1_0_project/acquireToHDMI_AXI_v1_0_project.gen/sources_1/ip/hdmi_tx_0" } ],
+        "OUTPUTDIR": [ { "value": "c:/users/ethan/desktop/add/labs/addlab6/addlab6/addlab6.tmp/acquiretohdmi_axi_v1_0_project/acquireToHDMI_AXI_v1_0_project.gen/sources_1/ip/hdmi_tx_0" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "." } ],
         "SWVERSION": [ { "value": "2026.1" } ],
@@ -128,5 +128,5 @@
       }
     }
   },
-  "checksum": "a590af51"
+  "checksum": "551bade6"
 }

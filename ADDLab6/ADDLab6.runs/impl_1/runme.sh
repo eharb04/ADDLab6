@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1'
+HD_PWD='C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/impl_1/ARMWithPWM_wrapper.tcl"
+  variable script "C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/impl_1/ARMWithPWM_wrapper.tcl"
   variable category "vivado_impl"
 }
 
@@ -105,35 +105,39 @@ set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
   set_param general.usePosixSpawnForFork 1
-  set_param chipscope.maxJobs 5
-  set_param runs.launchOptions { -jobs 20  }
+  set_param chipscope.maxJobs 4
+  set_param bd.open.in_stealth_mode 1
+  set_param runs.launchOptions { -jobs 8  }
 OPTRACE "create in-memory project" START { }
   create_project -in_memory -part xc7z010clg400-1
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.cache/wt [current_project]
-  set_property parent.project_path C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.xpr [current_project]
+  set_property webtalk.parent_dir C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.cache/wt [current_project]
+  set_property parent.project_path C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.xpr [current_project]
   set_property ip_repo_paths {
-  c:/Users/harba/Classes/DigitalDesign/lab_6/oscopeRepo/acquireToHDMI_AXI_1_0
-  C:/Users/harba/Classes/DigitalDesign/ipRepo/hdmi_tx_1.0
-  c:/Users/harba/Classes/DigitalDesign/lab_6/myRepo/enhancedPwm_AXI_1_0
+  c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/lab_6/oscopeRepo/acquireToHDMI_AXI_1_0
+  c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/oscopeRepo/acquireToHDMI_AXI_1_0
+  c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ipRepo/hdmi_tx_1.0
+  c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/myRepo/enhancedPwm_AXI_1_0
+  C:/Users/ethan/Desktop/ADD/Labs/ipRepo/hdmi_tx_1.0
+  c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/lab_6/myRepo/enhancedPwm_AXI_1_0
 } [current_project]
   update_ip_catalog
-  set_property ip_output_repo C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.cache/ip [current_project]
+  set_property ip_output_repo C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
   set_property XPM_LIBRARIES {XPM_CDC XPM_FIFO XPM_MEMORY} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1/ARMWithPWM_wrapper.dcp
+  add_files -quiet C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1/ARMWithPWM_wrapper.dcp
   set_msg_config -source 4 -id {BD 41-1661} -limit 0
   set_param project.isImplRun true
-  add_files C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/sources_1/bd/ARMWithPWM/ARMWithPWM.bd
+  add_files C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/sources_1/bd/ARMWithPWM/ARMWithPWM.bd
   set_param project.isImplRun false
 OPTRACE "read constraints: implementation" START { }
-  read_xdc C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc
-  read_xdc C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/new/ePWMConstraint.xdc
+  read_xdc C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc
+  read_xdc C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/new/ePWMConstraint.xdc
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }

@@ -4,7 +4,7 @@
     "xci_name": "clk_wiz_0",
     "component_reference": "xilinx.com:ip:clk_wiz:6.0",
     "ip_revision": "19",
-    "gen_directory": "c:/users/harba/classes/digitaldesign/lab_6/addlab6/addlab6/addlab5.tmp/acquiretohdmi_axi_v1_0_project/acquireToHDMI_AXI_v1_0_project.gen/sources_1/ip/clk_wiz_0",
+    "gen_directory": "c:/users/ethan/desktop/add/labs/addlab6/addlab6/addlab6.tmp/acquiretohdmi_axi_v1_0_project/acquireToHDMI_AXI_v1_0_project.gen/sources_1/ip/clk_wiz_0",
     "parameters": {
       "component_parameters": {
         "Component_Name": [ { "value": "clk_wiz_0", "resolve_type": "user", "usage": "all" } ],
@@ -599,7 +599,7 @@
         "IPCONTEXT": [ { "value": "IP_Flow" } ],
         "IPREVISION": [ { "value": "19" } ],
         "MANAGED": [ { "value": "TRUE" } ],
-        "OUTPUTDIR": [ { "value": "c:/users/harba/classes/digitaldesign/lab_6/addlab6/addlab6/addlab5.tmp/acquiretohdmi_axi_v1_0_project/acquireToHDMI_AXI_v1_0_project.gen/sources_1/ip/clk_wiz_0" } ],
+        "OUTPUTDIR": [ { "value": "c:/users/ethan/desktop/add/labs/addlab6/addlab6/addlab6.tmp/acquiretohdmi_axi_v1_0_project/acquireToHDMI_AXI_v1_0_project.gen/sources_1/ip/clk_wiz_0" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "." } ],
         "SWVERSION": [ { "value": "2026.1" } ],
@@ -686,5 +686,5 @@
       }
     }
   },
-  "checksum": "f24fa910"
+  "checksum": "2187f070"
 }

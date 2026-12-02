@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1/ARMWithPWM_wrapper.tcl"
+  variable script "C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1/ARMWithPWM_wrapper.tcl"
   variable category "vivado_synth"
 }
 
@@ -57,7 +57,7 @@ if {$::dispatch::connected} {
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
-set_param chipscope.maxJobs 5
+set_param bd.open.in_stealth_mode 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7z010clg400-1
 
@@ -65,33 +65,35 @@ set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.cache/wt [current_project]
-set_property parent.project_path C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.xpr [current_project]
+set_property webtalk.parent_dir C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.cache/wt [current_project]
+set_property parent.project_path C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.xpr [current_project]
 set_property XPM_LIBRARIES {XPM_CDC XPM_FIFO XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language VHDL [current_project]
 set_property ip_repo_paths {
-  c:/Users/harba/Classes/DigitalDesign/lab_6/oscopeRepo/acquireToHDMI_AXI_1_0
-  c:/Users/harba/Classes/DigitalDesign/ipRepo/hdmi_tx_1.0
-  c:/Users/harba/Classes/DigitalDesign/lab_6/myRepo/enhancedPwm_AXI_1_0
+  c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/lab_6/oscopeRepo/acquireToHDMI_AXI_1_0
+  c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/oscopeRepo/acquireToHDMI_AXI_1_0
+  c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ipRepo/hdmi_tx_1.0
+  c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/myRepo/enhancedPwm_AXI_1_0
+  c:/Users/ethan/Desktop/ADD/Labs/ipRepo/hdmi_tx_1.0
+  c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/lab_6/myRepo/enhancedPwm_AXI_1_0
 } [current_project]
 update_ip_catalog
-set_property ip_output_repo c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.cache/ip [current_project]
+set_property ip_output_repo c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_vhdl -library xil_defaultlib c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/hdl/ARMWithPWM_wrapper.vhd
-add_files C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/sources_1/bd/ARMWithPWM/ARMWithPWM.bd
-set_property used_in_implementation false [get_files -all c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/smartconnect.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/blk_mem_gen_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ARMWithPWM_ooc.xdc]
+read_vhdl -library xil_defaultlib C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/hdl/ARMWithPWM_wrapper.vhd
+add_files C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/sources_1/bd/ARMWithPWM/ARMWithPWM.bd
+set_property used_in_implementation false [get_files -all c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/smartconnect.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/blk_mem_gen_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ARMWithPWM_ooc.xdc]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -102,11 +104,11 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc
-set_property used_in_implementation false [get_files C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc]
+read_xdc C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc
+set_property used_in_implementation false [get_files C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc]
 
-read_xdc C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/new/ePWMConstraint.xdc
-set_property used_in_implementation false [get_files C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/new/ePWMConstraint.xdc]
+read_xdc C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/new/ePWMConstraint.xdc
+set_property used_in_implementation false [get_files C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/new/ePWMConstraint.xdc]
 
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]

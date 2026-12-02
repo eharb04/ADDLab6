@@ -2,8 +2,8 @@
 --Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------
 --Tool Version: Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
---Date        : Mon Nov 30 17:53:49 2026
---Host        : Jimmy running 64-bit major release  (build 9200)
+--Date        : Wed Dec  2 14:01:24 2026
+--Host        : ECO_Laptop running 64-bit major release  (build 9200)
 --Command     : generate_target ARMWithPWM.bd
 --Design      : ARMWithPWM
 --Purpose     : IP block netlist

@@ -1,0 +1,16 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Wed Dec  2 14:00:47 2026
+| Host         : ECO_Laptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'ARMWithPWM_acquireToHDMI_AXI_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of ARMWithPWM_acquireToHDMI_AXI_0_0 from xilinx.com:user:acquireToHDMI_AXI:1.0 (Rev. 2) to xilinx.com:user:acquireToHDMI_AXI:1.1 (Rev. 1)
+

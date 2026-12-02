@@ -2,6 +2,7 @@
   "schema": "xilinx.com:schema:json_instance:1.0",
   "ip_inst": {
     "xci_name": "clk_wiz_0",
+    "cell_name": "acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vc",
     "component_reference": "xilinx.com:ip:clk_wiz:6.0",
     "ip_revision": "19",
     "gen_directory": ".",
@@ -686,5 +687,5 @@
       }
     }
   },
-  "checksum": "c6875ad1"
+  "checksum": "b3f291d7"
 }

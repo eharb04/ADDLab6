@@ -226,7 +226,7 @@
                 "SX": "/acquireToHDMI_AXI_0",
                 "SI": "S00_AXI",
                 "SS": "S00_AXI_reg",
-                "SV": "xilinx.com:user:acquireToHDMI_AXI:1.0",
+                "SV": "xilinx.com:user:acquireToHDMI_AXI:1.1",
                 "TM": "both",
                 "TU": "register"
             }

@@ -46,8 +46,8 @@
 -- 
 -- DO NOT MODIFY THIS FILE.
 
--- IP VLNV: xilinx.com:user:acquireToHDMI_AXI:1.0
--- IP Revision: 2
+-- IP VLNV: xilinx.com:user:acquireToHDMI_AXI:1.1
+-- IP Revision: 1
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.ALL;

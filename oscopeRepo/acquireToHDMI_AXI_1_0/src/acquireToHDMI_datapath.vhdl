@@ -424,10 +424,12 @@ begin
     -- SgnToPixel
     trigVscr <= std_logic_vector(
         resize(
-            -shift_right(
-                signed(resize(unsigned(HEIGHT), 16)) * triggerVolt16bitSigned,
-                16
-            ) + to_signed(400, 32),
+            unsigned(
+                -shift_right(
+                    signed(resize(unsigned(HEIGHT), 16)) * triggerVolt16bitSigned,
+                    16
+                ) + to_signed(400, 32)
+            ),
             VIDEO_HEIGHT_IN_BITS
         )
     );

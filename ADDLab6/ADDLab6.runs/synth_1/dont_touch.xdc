@@ -17,10 +17,10 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==ARMWithPWM_
 # IP: bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/ARMWithPWM_axi_smc_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==ARMWithPWM_axi_smc_0 || ORIG_REF_NAME==ARMWithPWM_axi_smc_0} -quiet] -quiet
 
-# Block Designs: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/bd_634f.bd
+# Block Designs: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/bd_634f.bd
 # DONT_TOUCH constraint suppressed by (parent) sub-design file.
 
-# IP: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0.xci
+# IP: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0.xci
 # DONT_TOUCH constraint suppressed by (parent) sub-design file.
 
 # IP: bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0.xci
@@ -29,37 +29,34 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==ARMWithPWM_
 # IP: bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/ARMWithPWM_acquireToHDMI_AXI_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==ARMWithPWM_acquireToHDMI_AXI_0_0 || ORIG_REF_NAME==ARMWithPWM_acquireToHDMI_AXI_0_0} -quiet] -quiet
 
-# IP: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xci
+# IP: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==clk_wiz_0 || ORIG_REF_NAME==clk_wiz_0} -quiet] -quiet
 
-# IP: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/blk_mem_gen_0.xci
+# IP: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/blk_mem_gen_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==blk_mem_gen_0 || ORIG_REF_NAME==blk_mem_gen_0} -quiet] -quiet
 
-# IP: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdmi_tx_0.xci
+# IP: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdmi_tx_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==hdmi_tx_0 || ORIG_REF_NAME==hdmi_tx_0} -quiet] -quiet
 
-# XDC: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc
+# XDC: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc
 set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==ARMWithPWM_processing_system7_0_0 || ORIG_REF_NAME==ARMWithPWM_processing_system7_0_0} -quiet] {/inst } ]/inst ] -quiet] -quiet
 
-# XDC: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc
+# XDC: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc
 # DONT_TOUCH constraint suppressed by parent sub-design file.
 
-# XDC: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/ooc.xdc
+# XDC: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/ooc.xdc
 
-# XDC: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/smartconnect.xdc
+# XDC: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/smartconnect.xdc
 set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==ARMWithPWM_axi_smc_0 || ORIG_REF_NAME==ARMWithPWM_axi_smc_0} -quiet] {/inst } ]/inst ] -quiet] -quiet
 
-# XDC: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0_board.xdc
+# XDC: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0_board.xdc
 set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==ARMWithPWM_rst_ps7_0_50M_0 || ORIG_REF_NAME==ARMWithPWM_rst_ps7_0_50M_0} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
 
-# XDC: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc
+# XDC: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc
 set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==clk_wiz_0 || ORIG_REF_NAME==clk_wiz_0} -quiet] {/inst } ]/inst ] -quiet] -quiet
 
-# XDC: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0_ooc.xdc
+# XDC: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0_ooc.xdc
 
-# XDC: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/blk_mem_gen_0_ooc.xdc
+# XDC: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/blk_mem_gen_0_ooc.xdc
 
-# XDC: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc
-set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==ARMWithPWM_acquireToHDMI_AXI_0_0 || ORIG_REF_NAME==ARMWithPWM_acquireToHDMI_AXI_0_0} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
-
-# XDC: c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ARMWithPWM_ooc.xdc
+# XDC: c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ARMWithPWM_ooc.xdc

@@ -3,45 +3,51 @@
     with args -log ARMWithPWM_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source ARMWithPWM_wrapper.tcl
 
 
-INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 07-sep-2027.
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 02-sep-2027.
 #-----------------------------------------------------------
 # Vivado v2026.1 (64-bit)
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Mon Nov 30 18:04:26 2026
-# Process ID         : 47152
-# Current directory  : C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1
+# Start of session at: Wed Dec  2 14:01:32 2026
+# Process ID         : 49340
+# Current directory  : C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1
 # Command line       : vivado.exe -log ARMWithPWM_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ARMWithPWM_wrapper.tcl
-# Log file           : C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1/ARMWithPWM_wrapper.vds
-# Journal file       : C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1\vivado.jou
-# Running On         : Jimmy
+# Log file           : C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1/ARMWithPWM_wrapper.vds
+# Journal file       : C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1\vivado.jou
+# Running On         : ECO_Laptop
 # Platform           : Windows 11
-# Operating System   : 22631
-# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700H
-# CPU Frequency      : 2688 MHz
-# CPU Physical cores : 14
-# CPU Logical cores  : 20
+# Operating System   : 26200
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13620H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
 # Host memory        : 34014 MB
-# Swap memory        : 12529 MB
-# Total Virtual      : 46543 MB
-# Available Virtual  : 9030 MB
+# Swap memory        : 11811 MB
+# Total Virtual      : 45825 MB
+# Available Virtual  : 10276 MB
 #-----------------------------------------------------------
 
 ****** Vivado v2026.1 (64-bit)
   **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
   **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
   **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-  **** Start of session at: Mon Nov 30 18:04:26 2026
+  **** Start of session at: Wed Dec  2 14:01:32 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source ARMWithPWM_wrapper.tcl -notrace
-create_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 612.180 ; gain = 268.344
+create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 599.574 ; gain = 269.312
 INFO: [IP_Flow 19-234] Refreshing IP repositories
-INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/harba/Classes/DigitalDesign/lab_6/oscopeRepo/acquireToHDMI_AXI_1_0'.
-INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/harba/Classes/DigitalDesign/ipRepo/hdmi_tx_1.0'.
-INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/harba/Classes/DigitalDesign/lab_6/myRepo/enhancedPwm_AXI_1_0'.
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/lab_6/oscopeRepo/acquireToHDMI_AXI_1_0'; Can't find the specified path.
+If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/oscopeRepo/acquireToHDMI_AXI_1_0'.
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ipRepo/hdmi_tx_1.0'; Can't find the specified path.
+If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/myRepo/enhancedPwm_AXI_1_0'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/ethan/Desktop/ADD/Labs/ipRepo/hdmi_tx_1.0'.
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/lab_6/myRepo/enhancedPwm_AXI_1_0'; Can't find the specified path.
+If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
 Command: synth_design -top ARMWithPWM_wrapper -part xc7z010clg400-1
 Starting synth_design
@@ -51,63 +57,63 @@ INFO: [Device 21-403] Loading part xc7z010clg400-1
 INFO: [Designutils 20-5008] Incremental synthesis strategy default
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 33552
+INFO: [Synth 8-7075] Helper process launched with PID 41396
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 1424.457 ; gain = 576.973
+Starting RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1411.285 ; gain = 576.855
 ---------------------------------------------------------------------------------
-WARNING: [Synth 8-11065] parameter 'CTRLTOKEN0' becomes localparam in 'encode' with formal parameter declaration list [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:145]
-WARNING: [Synth 8-11065] parameter 'CTRLTOKEN1' becomes localparam in 'encode' with formal parameter declaration list [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:146]
-WARNING: [Synth 8-11065] parameter 'CTRLTOKEN2' becomes localparam in 'encode' with formal parameter declaration list [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:147]
-WARNING: [Synth 8-11065] parameter 'CTRLTOKEN3' becomes localparam in 'encode' with formal parameter declaration list [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:148]
-INFO: [Synth 8-638] synthesizing module 'ARMWithPWM_wrapper' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/hdl/ARMWithPWM_wrapper.vhd:60]
-INFO: [Synth 8-3491] module 'ARMWithPWM' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:15' bound to instance 'ARMWithPWM_i' of component 'ARMWithPWM' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/hdl/ARMWithPWM_wrapper.vhd:106]
-INFO: [Synth 8-638] synthesizing module 'ARMWithPWM' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:64]
-INFO: [Synth 8-3491] module 'ARMWithPWM_acquireToHDMI_AXI_0_0' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/synth/ARMWithPWM_acquireToHDMI_AXI_0_0.vhd:56' bound to instance 'acquireToHDMI_AXI_0' of component 'ARMWithPWM_acquireToHDMI_AXI_0_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:417]
-INFO: [Synth 8-638] synthesizing module 'ARMWithPWM_acquireToHDMI_AXI_0_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/synth/ARMWithPWM_acquireToHDMI_AXI_0_0.vhd:99]
+WARNING: [Synth 8-11065] parameter 'CTRLTOKEN0' becomes localparam in 'encode' with formal parameter declaration list [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:145]
+WARNING: [Synth 8-11065] parameter 'CTRLTOKEN1' becomes localparam in 'encode' with formal parameter declaration list [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:146]
+WARNING: [Synth 8-11065] parameter 'CTRLTOKEN2' becomes localparam in 'encode' with formal parameter declaration list [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:147]
+WARNING: [Synth 8-11065] parameter 'CTRLTOKEN3' becomes localparam in 'encode' with formal parameter declaration list [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:148]
+INFO: [Synth 8-638] synthesizing module 'ARMWithPWM_wrapper' [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/hdl/ARMWithPWM_wrapper.vhd:60]
+INFO: [Synth 8-3491] module 'ARMWithPWM' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:15' bound to instance 'ARMWithPWM_i' of component 'ARMWithPWM' [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/hdl/ARMWithPWM_wrapper.vhd:106]
+INFO: [Synth 8-638] synthesizing module 'ARMWithPWM' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:64]
+INFO: [Synth 8-3491] module 'ARMWithPWM_acquireToHDMI_AXI_0_0' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/synth/ARMWithPWM_acquireToHDMI_AXI_0_0.vhd:56' bound to instance 'acquireToHDMI_AXI_0' of component 'ARMWithPWM_acquireToHDMI_AXI_0_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:417]
+INFO: [Synth 8-638] synthesizing module 'ARMWithPWM_acquireToHDMI_AXI_0_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/synth/ARMWithPWM_acquireToHDMI_AXI_0_0.vhd:99]
 	Parameter C_S00_AXI_DATA_WIDTH bound to: 32 - type: integer 
 	Parameter C_S00_AXI_ADDR_WIDTH bound to: 4 - type: integer 
-INFO: [Synth 8-3491] module 'acquireToHDMI_AXI' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI.vhd:5' bound to instance 'U0' of component 'acquireToHDMI_AXI' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/synth/ARMWithPWM_acquireToHDMI_AXI_0_0.vhd:186]
-INFO: [Synth 8-638] synthesizing module 'acquireToHDMI_AXI' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI.vhd:70]
+INFO: [Synth 8-3491] module 'acquireToHDMI_AXI' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/hdl/acquireToHDMI_AXI.vhd:5' bound to instance 'U0' of component 'acquireToHDMI_AXI' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/synth/ARMWithPWM_acquireToHDMI_AXI_0_0.vhd:186]
+INFO: [Synth 8-638] synthesizing module 'acquireToHDMI_AXI' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/hdl/acquireToHDMI_AXI.vhd:70]
 	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
 	Parameter C_S_AXI_ADDR_WIDTH bound to: 4 - type: integer 
-INFO: [Synth 8-3491] module 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd:5' bound to instance 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst' of component 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI.vhd:127]
-INFO: [Synth 8-638] synthesizing module 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd:107]
-INFO: [Synth 8-226] default block is never used [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd:261]
-INFO: [Synth 8-3491] module 'acquireToHDMI' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI.vhd:11' bound to instance 'acquireToHDMI_inst' of component 'acquireToHDMI' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd:356]
-INFO: [Synth 8-638] synthesizing module 'acquireToHDMI' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI.vhd:33]
-INFO: [Synth 8-3491] module 'acquireToHDMI_datapath' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:29' bound to instance 'dp' of component 'acquireToHDMI_datapath' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI.vhd:43]
-INFO: [Synth 8-638] synthesizing module 'acquireToHDMI_datapath' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:48]
-INFO: [Synth 8-3491] module 'scopeFace' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/scopeFace.vhd:11' bound to instance 'sf' of component 'scopeFace' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:90]
-INFO: [Synth 8-638] synthesizing module 'scopeFace' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/scopeFace.vhd:28]
-INFO: [Synth 8-256] done synthesizing module 'scopeFace' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/scopeFace.vhd:28]
-INFO: [Synth 8-3491] module 'hdmi_tx_0' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/synth/hdmi_tx_0.v:53' bound to instance 'hdmi_inst' of component 'hdmi_tx_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:105]
-INFO: [Synth 8-6157] synthesizing module 'hdmi_tx_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/synth/hdmi_tx_0.v:53]
-INFO: [Synth 8-6157] synthesizing module 'hdmi_tx_v1_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/hdmi_tx_v1_0.v:70]
-INFO: [Synth 8-6157] synthesizing module 'srldelay' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/srldelay.v:70]
+INFO: [Synth 8-3491] module 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd:5' bound to instance 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst' of component 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/hdl/acquireToHDMI_AXI.vhd:127]
+INFO: [Synth 8-638] synthesizing module 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd:107]
+INFO: [Synth 8-226] default block is never used [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd:261]
+INFO: [Synth 8-3491] module 'acquireToHDMI' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI.vhd:11' bound to instance 'acquireToHDMI_inst' of component 'acquireToHDMI' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd:356]
+INFO: [Synth 8-638] synthesizing module 'acquireToHDMI' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI.vhd:33]
+INFO: [Synth 8-3491] module 'acquireToHDMI_datapath' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:29' bound to instance 'dp' of component 'acquireToHDMI_datapath' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI.vhd:43]
+INFO: [Synth 8-638] synthesizing module 'acquireToHDMI_datapath' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:48]
+INFO: [Synth 8-3491] module 'scopeFace' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/scopeFace.vhd:11' bound to instance 'sf' of component 'scopeFace' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:90]
+INFO: [Synth 8-638] synthesizing module 'scopeFace' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/scopeFace.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'scopeFace' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/scopeFace.vhd:28]
+INFO: [Synth 8-3491] module 'hdmi_tx_0' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/synth/hdmi_tx_0.v:53' bound to instance 'hdmi_inst' of component 'hdmi_tx_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:105]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_tx_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/synth/hdmi_tx_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_tx_v1_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/hdmi_tx_v1_0.v:70]
+INFO: [Synth 8-6157] synthesizing module 'srldelay' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/srldelay.v:70]
 INFO: [Synth 8-6157] synthesizing module 'SRL16E' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170749]
 INFO: [Synth 8-6155] done synthesizing module 'SRL16E' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170749]
-INFO: [Synth 8-6155] done synthesizing module 'srldelay' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/srldelay.v:70]
-INFO: [Synth 8-6157] synthesizing module 'encode' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
-INFO: [Synth 8-6155] done synthesizing module 'encode' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
-INFO: [Synth 8-6157] synthesizing module 'encode__parameterized0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
-INFO: [Synth 8-6155] done synthesizing module 'encode__parameterized0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
-INFO: [Synth 8-6157] synthesizing module 'encode__parameterized1' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
-INFO: [Synth 8-6155] done synthesizing module 'encode__parameterized1' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
-INFO: [Synth 8-6157] synthesizing module 'serdes_10_to_1' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/serdes_10_to_1.v:43]
+INFO: [Synth 8-6155] done synthesizing module 'srldelay' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/srldelay.v:70]
+INFO: [Synth 8-6157] synthesizing module 'encode' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
+INFO: [Synth 8-6155] done synthesizing module 'encode' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
+INFO: [Synth 8-6157] synthesizing module 'encode__parameterized0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
+INFO: [Synth 8-6155] done synthesizing module 'encode__parameterized0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
+INFO: [Synth 8-6157] synthesizing module 'encode__parameterized1' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
+INFO: [Synth 8-6155] done synthesizing module 'encode__parameterized1' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/encode.v:79]
+INFO: [Synth 8-6157] synthesizing module 'serdes_10_to_1' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/serdes_10_to_1.v:43]
 INFO: [Synth 8-6157] synthesizing module 'OSERDESE2' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:117683]
 INFO: [Synth 8-6155] done synthesizing module 'OSERDESE2' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:117683]
 INFO: [Synth 8-6157] synthesizing module 'OSERDESE2__parameterized0' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:117683]
 INFO: [Synth 8-6155] done synthesizing module 'OSERDESE2__parameterized0' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:117683]
-INFO: [Synth 8-6155] done synthesizing module 'serdes_10_to_1' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/serdes_10_to_1.v:43]
+INFO: [Synth 8-6155] done synthesizing module 'serdes_10_to_1' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/serdes_10_to_1.v:43]
 INFO: [Synth 8-6157] synthesizing module 'OBUFDS' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:113414]
 INFO: [Synth 8-6155] done synthesizing module 'OBUFDS' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:113414]
-INFO: [Synth 8-6155] done synthesizing module 'hdmi_tx_v1_0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/hdmi_tx_v1_0.v:70]
-INFO: [Synth 8-6155] done synthesizing module 'hdmi_tx_0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/synth/hdmi_tx_0.v:53]
-INFO: [Synth 8-3491] module 'videoSignalGenerator' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/videoSignalGenerator.vhdl:9' bound to instance 'vsg' of component 'videoSignalGenerator' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:127]
-INFO: [Synth 8-638] synthesizing module 'videoSignalGenerator' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/videoSignalGenerator.vhdl:20]
-INFO: [Synth 8-256] done synthesizing module 'videoSignalGenerator' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/videoSignalGenerator.vhdl:20]
-INFO: [Synth 8-3491] module 'blk_mem_gen_0' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/synth/blk_mem_gen_0.vhd:59' bound to instance 'ch1BRAM' of component 'blk_mem_gen_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:137]
-INFO: [Synth 8-638] synthesizing module 'blk_mem_gen_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/synth/blk_mem_gen_0.vhd:73]
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_tx_v1_0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/hdmi_tx_v1_0.v:70]
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_tx_0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/synth/hdmi_tx_0.v:53]
+INFO: [Synth 8-3491] module 'videoSignalGenerator' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/videoSignalGenerator.vhdl:9' bound to instance 'vsg' of component 'videoSignalGenerator' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:127]
+INFO: [Synth 8-638] synthesizing module 'videoSignalGenerator' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/videoSignalGenerator.vhdl:20]
+INFO: [Synth 8-256] done synthesizing module 'videoSignalGenerator' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/videoSignalGenerator.vhdl:20]
+INFO: [Synth 8-3491] module 'blk_mem_gen_0' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/synth/blk_mem_gen_0.vhd:59' bound to instance 'ch1BRAM' of component 'blk_mem_gen_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:137]
+INFO: [Synth 8-638] synthesizing module 'blk_mem_gen_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/synth/blk_mem_gen_0.vhd:73]
 	Parameter C_FAMILY bound to: zynq - type: string 
 	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
 	Parameter C_ELABORATION_DIR bound to: ./ - type: string 
@@ -184,157 +190,157 @@ INFO: [Synth 8-638] synthesizing module 'blk_mem_gen_0' [c:/Users/harba/Classes/
 	Parameter C_COUNT_18K_BRAM bound to: 1 - type: string 
 	Parameter C_MEMORY_OPTIMIZATION bound to: 1 - type: integer 
 	Parameter C_EST_POWER_SUMMARY bound to: Estimated Power for IP     :     2.7261 mW - type: string 
-INFO: [Synth 8-3491] module 'blk_mem_gen_v8_4_13' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/hdl/blk_mem_gen_v8_4_syn_rfs.vhd:195225' bound to instance 'U0' of component 'blk_mem_gen_v8_4_13' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/synth/blk_mem_gen_0.vhd:247]
-INFO: [Synth 8-256] done synthesizing module 'blk_mem_gen_0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/synth/blk_mem_gen_0.vhd:73]
-INFO: [Synth 8-3491] module 'blk_mem_gen_0' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/synth/blk_mem_gen_0.vhd:59' bound to instance 'ch2BRAM' of component 'blk_mem_gen_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:149]
+INFO: [Synth 8-3491] module 'blk_mem_gen_v8_4_13' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/hdl/blk_mem_gen_v8_4_syn_rfs.vhd:195225' bound to instance 'U0' of component 'blk_mem_gen_v8_4_13' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/synth/blk_mem_gen_0.vhd:247]
+INFO: [Synth 8-256] done synthesizing module 'blk_mem_gen_0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/synth/blk_mem_gen_0.vhd:73]
+INFO: [Synth 8-3491] module 'blk_mem_gen_0' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/blk_mem_gen_0/synth/blk_mem_gen_0.vhd:59' bound to instance 'ch2BRAM' of component 'blk_mem_gen_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:149]
 	Parameter N bound to: 8 - type: integer 
-INFO: [Synth 8-3491] module 'genericCounter' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:15' bound to instance 'shortCounter' of component 'genericCounter' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:161]
-INFO: [Synth 8-638] synthesizing module 'genericCounter' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
-INFO: [Synth 8-256] done synthesizing module 'genericCounter' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
+INFO: [Synth 8-3491] module 'genericCounter' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:15' bound to instance 'shortCounter' of component 'genericCounter' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:161]
+INFO: [Synth 8-638] synthesizing module 'genericCounter' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
+INFO: [Synth 8-256] done synthesizing module 'genericCounter' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
 	Parameter N bound to: 24 - type: integer 
-INFO: [Synth 8-3491] module 'genericCounter' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:15' bound to instance 'longCounter' of component 'genericCounter' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:170]
-INFO: [Synth 8-638] synthesizing module 'genericCounter__parameterized1' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
-INFO: [Synth 8-256] done synthesizing module 'genericCounter__parameterized1' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
+INFO: [Synth 8-3491] module 'genericCounter' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:15' bound to instance 'longCounter' of component 'genericCounter' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:170]
+INFO: [Synth 8-638] synthesizing module 'genericCounter__parameterized1' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
+INFO: [Synth 8-256] done synthesizing module 'genericCounter__parameterized1' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
 	Parameter N bound to: 32 - type: integer 
-INFO: [Synth 8-3491] module 'genericCounter' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:15' bound to instance 'sampleCounter' of component 'genericCounter' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:179]
-INFO: [Synth 8-638] synthesizing module 'genericCounter__parameterized3' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
-INFO: [Synth 8-256] done synthesizing module 'genericCounter__parameterized3' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
+INFO: [Synth 8-3491] module 'genericCounter' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:15' bound to instance 'sampleCounter' of component 'genericCounter' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:179]
+INFO: [Synth 8-638] synthesizing module 'genericCounter__parameterized3' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
+INFO: [Synth 8-256] done synthesizing module 'genericCounter__parameterized3' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
 	Parameter N bound to: 32 - type: integer 
-INFO: [Synth 8-3491] module 'genericMux4x1' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/genericMux4x1.vhd:9' bound to instance 'sampleMux' of component 'genericMux4x1' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:197]
-INFO: [Synth 8-638] synthesizing module 'genericMux4x1' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/genericMux4x1.vhd:16]
-INFO: [Synth 8-256] done synthesizing module 'genericMux4x1' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/genericMux4x1.vhd:16]
+INFO: [Synth 8-3491] module 'genericMux4x1' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/genericMux4x1.vhd:9' bound to instance 'sampleMux' of component 'genericMux4x1' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:197]
+INFO: [Synth 8-638] synthesizing module 'genericMux4x1' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/genericMux4x1.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'genericMux4x1' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/genericMux4x1.vhd:16]
 	Parameter N bound to: 10 - type: integer 
-INFO: [Synth 8-3491] module 'genericCounter' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:15' bound to instance 'dataStorageCounter' of component 'genericCounter' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:207]
-INFO: [Synth 8-638] synthesizing module 'genericCounter__parameterized5' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
-INFO: [Synth 8-256] done synthesizing module 'genericCounter__parameterized5' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
+INFO: [Synth 8-3491] module 'genericCounter' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:15' bound to instance 'dataStorageCounter' of component 'genericCounter' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:207]
+INFO: [Synth 8-638] synthesizing module 'genericCounter__parameterized5' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
+INFO: [Synth 8-256] done synthesizing module 'genericCounter__parameterized5' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:23]
 	Parameter N bound to: 8 - type: integer 
-INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'shortComp' of component 'genericCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:216]
-INFO: [Synth 8-638] synthesizing module 'genericCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
-INFO: [Synth 8-256] done synthesizing module 'genericCompare' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
+INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'shortComp' of component 'genericCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:216]
+INFO: [Synth 8-638] synthesizing module 'genericCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'genericCompare' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
 	Parameter N bound to: 24 - type: integer 
-INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'longComp' of component 'genericCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:224]
-INFO: [Synth 8-638] synthesizing module 'genericCompare__parameterized1' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
-INFO: [Synth 8-256] done synthesizing module 'genericCompare__parameterized1' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
+INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'longComp' of component 'genericCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:224]
+INFO: [Synth 8-638] synthesizing module 'genericCompare__parameterized1' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'genericCompare__parameterized1' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
 	Parameter N bound to: 32 - type: integer 
-INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'sampleComp' of component 'genericCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:232]
-INFO: [Synth 8-638] synthesizing module 'genericCompare__parameterized3' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
-INFO: [Synth 8-256] done synthesizing module 'genericCompare__parameterized3' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
+INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'sampleComp' of component 'genericCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:232]
+INFO: [Synth 8-638] synthesizing module 'genericCompare__parameterized3' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'genericCompare__parameterized3' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
 	Parameter N bound to: 10 - type: integer 
-INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'dataStorageComp' of component 'genericCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:241]
-INFO: [Synth 8-638] synthesizing module 'genericCompare__parameterized5' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
-INFO: [Synth 8-256] done synthesizing module 'genericCompare__parameterized5' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
+INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'dataStorageComp' of component 'genericCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:241]
+INFO: [Synth 8-638] synthesizing module 'genericCompare__parameterized5' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'genericCompare__parameterized5' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
 	Parameter N bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'twosToPixel' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/twosToPixel.vhd:25' bound to instance 'ch1TwosToPixel' of component 'twosToPixel' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:250]
-INFO: [Synth 8-638] synthesizing module 'twosToPixel' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/twosToPixel.vhd:37]
-INFO: [Synth 8-256] done synthesizing module 'twosToPixel' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/twosToPixel.vhd:37]
+INFO: [Synth 8-3491] module 'twosToPixel' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/twosToPixel.vhd:25' bound to instance 'ch1TwosToPixel' of component 'twosToPixel' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:250]
+INFO: [Synth 8-638] synthesizing module 'twosToPixel' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/twosToPixel.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'twosToPixel' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/twosToPixel.vhd:37]
 	Parameter N bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'twosToPixel' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/twosToPixel.vhd:25' bound to instance 'ch2TwosToPixel' of component 'twosToPixel' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:261]
+INFO: [Synth 8-3491] module 'twosToPixel' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/twosToPixel.vhd:25' bound to instance 'ch2TwosToPixel' of component 'twosToPixel' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:261]
 	Parameter N bound to: 10 - type: integer 
-INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'ch1PixelComp' of component 'genericCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:272]
+INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'ch1PixelComp' of component 'genericCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:272]
 	Parameter N bound to: 10 - type: integer 
-INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'ch2PixelComp' of component 'genericCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:281]
+INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'ch2PixelComp' of component 'genericCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:281]
 	Parameter N bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'signedCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/signedCompare.vhd:25' bound to instance 'ch1TriggerCompOld' of component 'signedCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:289]
-INFO: [Synth 8-638] synthesizing module 'signedCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/signedCompare.vhd:38]
-INFO: [Synth 8-256] done synthesizing module 'signedCompare' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/signedCompare.vhd:38]
+INFO: [Synth 8-3491] module 'signedCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/signedCompare.vhd:25' bound to instance 'ch1TriggerCompOld' of component 'signedCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:289]
+INFO: [Synth 8-638] synthesizing module 'signedCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/signedCompare.vhd:38]
+INFO: [Synth 8-256] done synthesizing module 'signedCompare' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/signedCompare.vhd:38]
 	Parameter N bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'signedCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/signedCompare.vhd:25' bound to instance 'ch1TriggerCompNew' of component 'signedCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:297]
+INFO: [Synth 8-3491] module 'signedCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/signedCompare.vhd:25' bound to instance 'ch1TriggerCompNew' of component 'signedCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:297]
 	Parameter N bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'genericRegister' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/genericRegister.vhd:11' bound to instance 'ch1DataOldReg' of component 'genericRegister' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:306]
-INFO: [Synth 8-638] synthesizing module 'genericRegister' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/genericRegister.vhd:18]
-INFO: [Synth 8-256] done synthesizing module 'genericRegister' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/genericRegister.vhd:18]
+INFO: [Synth 8-3491] module 'genericRegister' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/genericRegister.vhd:11' bound to instance 'ch1DataOldReg' of component 'genericRegister' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:306]
+INFO: [Synth 8-638] synthesizing module 'genericRegister' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/genericRegister.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'genericRegister' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/genericRegister.vhd:18]
 	Parameter N bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'genericRegister' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/genericRegister.vhd:11' bound to instance 'ch1DataNewReg' of component 'genericRegister' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:315]
+INFO: [Synth 8-3491] module 'genericRegister' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/genericRegister.vhd:11' bound to instance 'ch1DataNewReg' of component 'genericRegister' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:315]
 	Parameter N bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'genericRegister' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/genericRegister.vhd:11' bound to instance 'ch2DataOldReg' of component 'genericRegister' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:323]
+INFO: [Synth 8-3491] module 'genericRegister' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/genericRegister.vhd:11' bound to instance 'ch2DataOldReg' of component 'genericRegister' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:323]
 	Parameter N bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'genericRegister' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/genericRegister.vhd:11' bound to instance 'ch2DataNewReg' of component 'genericRegister' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:332]
+INFO: [Synth 8-3491] module 'genericRegister' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/genericRegister.vhd:11' bound to instance 'ch2DataNewReg' of component 'genericRegister' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:332]
 	Parameter N bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'signedCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/signedCompare.vhd:25' bound to instance 'ch2TriggerCompOld' of component 'signedCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:341]
+INFO: [Synth 8-3491] module 'signedCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/signedCompare.vhd:25' bound to instance 'ch2TriggerCompOld' of component 'signedCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:341]
 	Parameter N bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'signedCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/signedCompare.vhd:25' bound to instance 'ch2TriggerCompNew' of component 'signedCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:349]
-INFO: [Synth 8-3491] module 'clk_wiz_0' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.v:67' bound to instance 'vc' of component 'clk_wiz_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:358]
-INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.v:67]
-INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0_clk_wiz' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0_clk_wiz.v:67]
+INFO: [Synth 8-3491] module 'signedCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/signedCompare.vhd:25' bound to instance 'ch2TriggerCompNew' of component 'signedCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:349]
+INFO: [Synth 8-3491] module 'clk_wiz_0' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.v:67' bound to instance 'vc' of component 'clk_wiz_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:358]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.v:67]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0_clk_wiz' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0_clk_wiz.v:67]
 INFO: [Synth 8-6157] synthesizing module 'IBUF' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:82818]
 INFO: [Synth 8-6155] done synthesizing module 'IBUF' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:82818]
 INFO: [Synth 8-6157] synthesizing module 'MMCME2_ADV' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:95724]
 INFO: [Synth 8-6155] done synthesizing module 'MMCME2_ADV' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:95724]
 INFO: [Synth 8-6157] synthesizing module 'BUFG' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
 INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
-INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0_clk_wiz' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0_clk_wiz.v:67]
-INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.v:67]
-INFO: [Synth 8-256] done synthesizing module 'acquireToHDMI_datapath' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_datapath.vhdl:48]
-INFO: [Synth 8-3491] module 'acquireToHDMI_fsm' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_fsm.vhdl:25' bound to instance 'cu' of component 'acquireToHDMI_fsm' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI.vhd:63]
-INFO: [Synth 8-638] synthesizing module 'acquireToHDMI_fsm' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_fsm.vhdl:32]
-INFO: [Synth 8-256] done synthesizing module 'acquireToHDMI_fsm' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI_fsm.vhdl:32]
-INFO: [Synth 8-256] done synthesizing module 'acquireToHDMI' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/src/acquireToHDMI.vhd:33]
-INFO: [Synth 8-256] done synthesizing module 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd:107]
-INFO: [Synth 8-256] done synthesizing module 'acquireToHDMI_AXI' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/16cc/hdl/acquireToHDMI_AXI.vhd:70]
-INFO: [Synth 8-256] done synthesizing module 'ARMWithPWM_acquireToHDMI_AXI_0_0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/synth/ARMWithPWM_acquireToHDMI_AXI_0_0.vhd:99]
-INFO: [Synth 8-3491] module 'ARMWithPWM_axi_smc_0' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/synth/ARMWithPWM_axi_smc_0.v:53' bound to instance 'axi_smc' of component 'ARMWithPWM_axi_smc_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:458]
-INFO: [Synth 8-6157] synthesizing module 'ARMWithPWM_axi_smc_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/synth/ARMWithPWM_axi_smc_0.v:53]
-INFO: [Synth 8-6157] synthesizing module 'bd_634f' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:10]
-INFO: [Synth 8-6157] synthesizing module 'bd_634f_sc_ul_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/synth/bd_634f_sc_ul_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0_clk_wiz' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0_clk_wiz.v:67]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.v:67]
+INFO: [Synth 8-256] done synthesizing module 'acquireToHDMI_datapath' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_datapath.vhdl:48]
+INFO: [Synth 8-3491] module 'acquireToHDMI_fsm' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_fsm.vhdl:25' bound to instance 'cu' of component 'acquireToHDMI_fsm' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI.vhd:63]
+INFO: [Synth 8-638] synthesizing module 'acquireToHDMI_fsm' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_fsm.vhdl:32]
+INFO: [Synth 8-256] done synthesizing module 'acquireToHDMI_fsm' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI_fsm.vhdl:32]
+INFO: [Synth 8-256] done synthesizing module 'acquireToHDMI' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/src/acquireToHDMI.vhd:33]
+INFO: [Synth 8-256] done synthesizing module 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/hdl/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI.vhd:107]
+INFO: [Synth 8-256] done synthesizing module 'acquireToHDMI_AXI' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/17d7/hdl/acquireToHDMI_AXI.vhd:70]
+INFO: [Synth 8-256] done synthesizing module 'ARMWithPWM_acquireToHDMI_AXI_0_0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/synth/ARMWithPWM_acquireToHDMI_AXI_0_0.vhd:99]
+INFO: [Synth 8-3491] module 'ARMWithPWM_axi_smc_0' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/synth/ARMWithPWM_axi_smc_0.v:53' bound to instance 'axi_smc' of component 'ARMWithPWM_axi_smc_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:458]
+INFO: [Synth 8-6157] synthesizing module 'ARMWithPWM_axi_smc_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/synth/ARMWithPWM_axi_smc_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_634f' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:10]
+INFO: [Synth 8-6157] synthesizing module 'bd_634f_sc_ul_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/synth/bd_634f_sc_ul_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_sync_rst' [C:/AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
 INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_sync_rst' (0#1) [C:/AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
-INFO: [Synth 8-6155] done synthesizing module 'bd_634f_sc_ul_0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/synth/bd_634f_sc_ul_0.sv:53]
-WARNING: [Synth 8-7071] port 'aresetn_out' of module 'bd_634f_sc_ul_0' is unconnected for instance 'sc_ul' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:248]
-WARNING: [Synth 8-7071] port 'pc_asserted' of module 'bd_634f_sc_ul_0' is unconnected for instance 'sc_ul' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:248]
-WARNING: [Synth 8-7071] port 'pc_status' of module 'bd_634f_sc_ul_0' is unconnected for instance 'sc_ul' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:248]
-WARNING: [Synth 8-7023] instance 'sc_ul' of module 'bd_634f_sc_ul_0' has 81 connections declared, but only 78 given [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:248]
-INFO: [Synth 8-6155] done synthesizing module 'bd_634f' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:10]
-INFO: [Synth 8-6155] done synthesizing module 'ARMWithPWM_axi_smc_0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/synth/ARMWithPWM_axi_smc_0.v:53]
-INFO: [Synth 8-3491] module 'ARMWithPWM_enhancedPwm_AXI_0_0' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_enhancedPwm_AXI_0_0/synth/ARMWithPWM_enhancedPwm_AXI_0_0.vhd:56' bound to instance 'enhancedPwm_AXI_0' of component 'ARMWithPWM_enhancedPwm_AXI_0_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:539]
-INFO: [Synth 8-638] synthesizing module 'ARMWithPWM_enhancedPwm_AXI_0_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_enhancedPwm_AXI_0_0/synth/ARMWithPWM_enhancedPwm_AXI_0_0.vhd:85]
+INFO: [Synth 8-6155] done synthesizing module 'bd_634f_sc_ul_0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/synth/bd_634f_sc_ul_0.sv:53]
+WARNING: [Synth 8-7071] port 'aresetn_out' of module 'bd_634f_sc_ul_0' is unconnected for instance 'sc_ul' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:248]
+WARNING: [Synth 8-7071] port 'pc_asserted' of module 'bd_634f_sc_ul_0' is unconnected for instance 'sc_ul' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:248]
+WARNING: [Synth 8-7071] port 'pc_status' of module 'bd_634f_sc_ul_0' is unconnected for instance 'sc_ul' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:248]
+WARNING: [Synth 8-7023] instance 'sc_ul' of module 'bd_634f_sc_ul_0' has 81 connections declared, but only 78 given [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:248]
+INFO: [Synth 8-6155] done synthesizing module 'bd_634f' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/synth/bd_634f.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'ARMWithPWM_axi_smc_0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/synth/ARMWithPWM_axi_smc_0.v:53]
+INFO: [Synth 8-3491] module 'ARMWithPWM_enhancedPwm_AXI_0_0' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_enhancedPwm_AXI_0_0/synth/ARMWithPWM_enhancedPwm_AXI_0_0.vhd:56' bound to instance 'enhancedPwm_AXI_0' of component 'ARMWithPWM_enhancedPwm_AXI_0_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:539]
+INFO: [Synth 8-638] synthesizing module 'ARMWithPWM_enhancedPwm_AXI_0_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_enhancedPwm_AXI_0_0/synth/ARMWithPWM_enhancedPwm_AXI_0_0.vhd:85]
 	Parameter C_S00_AXI_DATA_WIDTH bound to: 32 - type: integer 
 	Parameter C_S00_AXI_ADDR_WIDTH bound to: 4 - type: integer 
-INFO: [Synth 8-3491] module 'enhancedPwm_AXI' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI.vhd:5' bound to instance 'U0' of component 'enhancedPwm_AXI' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_enhancedPwm_AXI_0_0/synth/ARMWithPWM_enhancedPwm_AXI_0_0.vhd:158]
-INFO: [Synth 8-638] synthesizing module 'enhancedPwm_AXI' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI.vhd:51]
+INFO: [Synth 8-3491] module 'enhancedPwm_AXI' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI.vhd:5' bound to instance 'U0' of component 'enhancedPwm_AXI' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_enhancedPwm_AXI_0_0/synth/ARMWithPWM_enhancedPwm_AXI_0_0.vhd:158]
+INFO: [Synth 8-638] synthesizing module 'enhancedPwm_AXI' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI.vhd:51]
 	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
 	Parameter C_S_AXI_ADDR_WIDTH bound to: 4 - type: integer 
-INFO: [Synth 8-3491] module 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:5' bound to instance 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI_inst' of component 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI.vhd:90]
-INFO: [Synth 8-638] synthesizing module 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:88]
-INFO: [Synth 8-226] default block is never used [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:231]
-INFO: [Synth 8-3491] module 'enhancedPwm' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:7' bound to instance 'enhancedPwm_inst' of component 'enhancedPwm' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:326]
-INFO: [Synth 8-638] synthesizing module 'enhancedPwm' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:17]
+INFO: [Synth 8-3491] module 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:5' bound to instance 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI_inst' of component 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI.vhd:90]
+INFO: [Synth 8-638] synthesizing module 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:88]
+INFO: [Synth 8-226] default block is never used [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:231]
+INFO: [Synth 8-3491] module 'enhancedPwm' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:7' bound to instance 'enhancedPwm_inst' of component 'enhancedPwm' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:326]
+INFO: [Synth 8-638] synthesizing module 'enhancedPwm' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:17]
 	Parameter N bound to: 8 - type: integer 
-INFO: [Synth 8-3491] module 'genericCounter' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:15' bound to instance 'counter_inst' of component 'genericCounter' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:29]
+INFO: [Synth 8-3491] module 'genericCounter' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericCounter.vhd:15' bound to instance 'counter_inst' of component 'genericCounter' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:29]
 	Parameter N bound to: 8 - type: integer 
-INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'rollCompare' of component 'genericCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:37]
+INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'rollCompare' of component 'genericCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:37]
 	Parameter N bound to: 9 - type: integer 
-INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'dutyCompare' of component 'genericCompare' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:53]
-INFO: [Synth 8-638] synthesizing module 'genericCompare__parameterized8' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
-INFO: [Synth 8-256] done synthesizing module 'genericCompare__parameterized8' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
-INFO: [Synth 8-256] done synthesizing module 'enhancedPwm' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:17]
-INFO: [Synth 8-256] done synthesizing module 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:88]
-INFO: [Synth 8-256] done synthesizing module 'enhancedPwm_AXI' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI.vhd:51]
-INFO: [Synth 8-256] done synthesizing module 'ARMWithPWM_enhancedPwm_AXI_0_0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_enhancedPwm_AXI_0_0/synth/ARMWithPWM_enhancedPwm_AXI_0_0.vhd:85]
-INFO: [Synth 8-3491] module 'ARMWithPWM_processing_system7_0_0' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:53' bound to instance 'processing_system7_0' of component 'ARMWithPWM_processing_system7_0_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:566]
-INFO: [Synth 8-6157] synthesizing module 'ARMWithPWM_processing_system7_0_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:53]
-INFO: [Synth 8-6157] synthesizing module 'processing_system7_v5_5_processing_system7' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_processing_system7.v:152]
+INFO: [Synth 8-3491] module 'genericCompare' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:10' bound to instance 'dutyCompare' of component 'genericCompare' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:53]
+INFO: [Synth 8-638] synthesizing module 'genericCompare__parameterized8' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'genericCompare__parameterized8' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/genericComparator.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'enhancedPwm' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/src/enhancedPwm.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:88]
+INFO: [Synth 8-256] done synthesizing module 'enhancedPwm_AXI' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI.vhd:51]
+INFO: [Synth 8-256] done synthesizing module 'ARMWithPWM_enhancedPwm_AXI_0_0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_enhancedPwm_AXI_0_0/synth/ARMWithPWM_enhancedPwm_AXI_0_0.vhd:85]
+INFO: [Synth 8-3491] module 'ARMWithPWM_processing_system7_0_0' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:53' bound to instance 'processing_system7_0' of component 'ARMWithPWM_processing_system7_0_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:566]
+INFO: [Synth 8-6157] synthesizing module 'ARMWithPWM_processing_system7_0_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'processing_system7_v5_5_processing_system7' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_processing_system7.v:152]
 INFO: [Synth 8-6157] synthesizing module 'BIBUF' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2325]
 INFO: [Synth 8-6155] done synthesizing module 'BIBUF' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2325]
 INFO: [Synth 8-6157] synthesizing module 'PS7' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:145709]
 INFO: [Synth 8-6155] done synthesizing module 'PS7' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:145709]
-INFO: [Synth 8-6155] done synthesizing module 'processing_system7_v5_5_processing_system7' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_processing_system7.v:152]
-INFO: [Synth 8-7071] port 'M_AXI_GP0_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'M_AXI_GP1_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'S_AXI_GP0_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'S_AXI_GP1_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'S_AXI_ACP_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'S_AXI_HP0_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'S_AXI_HP1_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'S_AXI_HP2_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'S_AXI_HP3_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'DMA0_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'DMA1_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'DMA2_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7071] port 'DMA3_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-7023] instance 'inst' of module 'processing_system7_v5_5_processing_system7' has 685 connections declared, but only 672 given [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
-INFO: [Synth 8-6155] done synthesizing module 'ARMWithPWM_processing_system7_0_0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:53]
-INFO: [Synth 8-3491] module 'ARMWithPWM_rst_ps7_0_50M_0' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/synth/ARMWithPWM_rst_ps7_0_50M_0.vhd:59' bound to instance 'rst_ps7_0_50M' of component 'ARMWithPWM_rst_ps7_0_50M_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:635]
-INFO: [Synth 8-638] synthesizing module 'ARMWithPWM_rst_ps7_0_50M_0' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/synth/ARMWithPWM_rst_ps7_0_50M_0.vhd:74]
+INFO: [Synth 8-6155] done synthesizing module 'processing_system7_v5_5_processing_system7' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_processing_system7.v:152]
+INFO: [Synth 8-7071] port 'M_AXI_GP0_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'M_AXI_GP1_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'S_AXI_GP0_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'S_AXI_GP1_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'S_AXI_ACP_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'S_AXI_HP0_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'S_AXI_HP1_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'S_AXI_HP2_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'S_AXI_HP3_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'DMA0_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'DMA1_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'DMA2_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7071] port 'DMA3_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-7023] instance 'inst' of module 'processing_system7_v5_5_processing_system7' has 685 connections declared, but only 672 given [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:331]
+INFO: [Synth 8-6155] done synthesizing module 'ARMWithPWM_processing_system7_0_0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/synth/ARMWithPWM_processing_system7_0_0.v:53]
+INFO: [Synth 8-3491] module 'ARMWithPWM_rst_ps7_0_50M_0' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/synth/ARMWithPWM_rst_ps7_0_50M_0.vhd:59' bound to instance 'rst_ps7_0_50M' of component 'ARMWithPWM_rst_ps7_0_50M_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:635]
+INFO: [Synth 8-638] synthesizing module 'ARMWithPWM_rst_ps7_0_50M_0' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/synth/ARMWithPWM_rst_ps7_0_50M_0.vhd:74]
 	Parameter C_FAMILY bound to: zynq - type: string 
 	Parameter C_EXT_RST_WIDTH bound to: 4 - type: integer 
 	Parameter C_AUX_RST_WIDTH bound to: 4 - type: integer 
@@ -344,45 +350,45 @@ INFO: [Synth 8-638] synthesizing module 'ARMWithPWM_rst_ps7_0_50M_0' [c:/Users/h
 	Parameter C_NUM_PERP_RST bound to: 1 - type: integer 
 	Parameter C_NUM_INTERCONNECT_ARESETN bound to: 1 - type: integer 
 	Parameter C_NUM_PERP_ARESETN bound to: 1 - type: integer 
-INFO: [Synth 8-3491] module 'proc_sys_reset' declared at 'c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1243' bound to instance 'U0' of component 'proc_sys_reset' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/synth/ARMWithPWM_rst_ps7_0_50M_0.vhd:139]
-INFO: [Synth 8-638] synthesizing module 'proc_sys_reset' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1302]
+INFO: [Synth 8-3491] module 'proc_sys_reset' declared at 'c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1243' bound to instance 'U0' of component 'proc_sys_reset' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/synth/ARMWithPWM_rst_ps7_0_50M_0.vhd:139]
+INFO: [Synth 8-638] synthesizing module 'proc_sys_reset' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1302]
 	Parameter INIT bound to: 1'b1 
-INFO: [Synth 8-113] binding component instance 'FDRE_inst' to cell 'FDRE' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1371]
+INFO: [Synth 8-113] binding component instance 'FDRE_inst' to cell 'FDRE' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1371]
 	Parameter INIT bound to: 1'b1 
-INFO: [Synth 8-113] binding component instance 'FDRE_BSR' to cell 'FDRE' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1387]
+INFO: [Synth 8-113] binding component instance 'FDRE_BSR' to cell 'FDRE' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1387]
 	Parameter INIT bound to: 1'b0 
-INFO: [Synth 8-113] binding component instance 'FDRE_BSR_N' to cell 'FDRE' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1413]
+INFO: [Synth 8-113] binding component instance 'FDRE_BSR_N' to cell 'FDRE' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1413]
 	Parameter INIT bound to: 1'b1 
-INFO: [Synth 8-113] binding component instance 'FDRE_PER' to cell 'FDRE' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1436]
+INFO: [Synth 8-113] binding component instance 'FDRE_PER' to cell 'FDRE' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1436]
 	Parameter INIT bound to: 1'b0 
-INFO: [Synth 8-113] binding component instance 'FDRE_PER_N' to cell 'FDRE' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1460]
-INFO: [Synth 8-638] synthesizing module 'lpf' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:821]
-INFO: [Synth 8-3491] module 'SRL16' declared at 'C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170733' bound to instance 'POR_SRL_I' of component 'SRL16' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:873]
+INFO: [Synth 8-113] binding component instance 'FDRE_PER_N' to cell 'FDRE' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1460]
+INFO: [Synth 8-638] synthesizing module 'lpf' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:821]
+INFO: [Synth 8-3491] module 'SRL16' declared at 'C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170733' bound to instance 'POR_SRL_I' of component 'SRL16' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:873]
 INFO: [Synth 8-6157] synthesizing module 'SRL16' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170733]
 INFO: [Synth 8-6155] done synthesizing module 'SRL16' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170733]
 	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
 	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
 	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
 	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
-INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at 'C:/AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_EXT' of component 'xpm_cdc_single' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:968]
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at 'C:/AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_EXT' of component 'xpm_cdc_single' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:968]
 INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_single' [C:/AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
 INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_single' (0#1) [C:/AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
 	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
 	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
 	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
 	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
-INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at 'C:/AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_AUX' of component 'xpm_cdc_single' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1015]
-INFO: [Synth 8-256] done synthesizing module 'lpf' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:821]
-INFO: [Synth 8-638] synthesizing module 'sequence_psr' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:304]
-INFO: [Synth 8-638] synthesizing module 'upcnt_n' [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:126]
-INFO: [Synth 8-256] done synthesizing module 'upcnt_n' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:126]
-INFO: [Synth 8-256] done synthesizing module 'sequence_psr' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:304]
-INFO: [Synth 8-256] done synthesizing module 'proc_sys_reset' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1302]
-INFO: [Synth 8-256] done synthesizing module 'ARMWithPWM_rst_ps7_0_50M_0' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/synth/ARMWithPWM_rst_ps7_0_50M_0.vhd:74]
-INFO: [Synth 8-256] done synthesizing module 'ARMWithPWM' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:64]
-INFO: [Synth 8-256] done synthesizing module 'ARMWithPWM_wrapper' (0#1) [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/hdl/ARMWithPWM_wrapper.vhd:60]
-WARNING: [Synth 8-6014] Unused sequential element hdmi_ctl1_reg was removed.  [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/hdmi_tx_v1_0.v:148]
-WARNING: [Synth 8-6014] Unused sequential element slv_reg1_reg was removed.  [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:226]
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at 'C:/AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_AUX' of component 'xpm_cdc_single' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1015]
+INFO: [Synth 8-256] done synthesizing module 'lpf' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:821]
+INFO: [Synth 8-638] synthesizing module 'sequence_psr' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:304]
+INFO: [Synth 8-638] synthesizing module 'upcnt_n' [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'upcnt_n' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'sequence_psr' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:304]
+INFO: [Synth 8-256] done synthesizing module 'proc_sys_reset' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1302]
+INFO: [Synth 8-256] done synthesizing module 'ARMWithPWM_rst_ps7_0_50M_0' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/synth/ARMWithPWM_rst_ps7_0_50M_0.vhd:74]
+INFO: [Synth 8-256] done synthesizing module 'ARMWithPWM' (0#1) [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/synth/ARMWithPWM.vhd:64]
+INFO: [Synth 8-256] done synthesizing module 'ARMWithPWM_wrapper' (0#1) [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/hdl/ARMWithPWM_wrapper.vhd:60]
+WARNING: [Synth 8-6014] Unused sequential element hdmi_ctl1_reg was removed.  [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/hdmi_tx_0/hdl/hdmi_tx_v1_0.v:148]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg1_reg was removed.  [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ipshared/1828/hdl/enhancedPwm_AXI_slave_lite_v1_0_S00_AXI.vhd:226]
 WARNING: [Synth 8-7129] Port src_clk in module xpm_cdc_single is either unconnected or has no load
 WARNING: [Synth 8-7129] Port ENET0_GMII_COL in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
 WARNING: [Synth 8-7129] Port ENET0_GMII_CRS in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
@@ -485,102 +491,80 @@ WARNING: [Synth 8-7129] Port din[51] in module sc_ultralite_v1_0_1_mux_hot__para
 WARNING: [Synth 8-7129] Port din[50] in module sc_ultralite_v1_0_1_mux_hot__parameterized9 is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:22 ; elapsed = 00:00:37 . Memory (MB): peak = 1844.520 ; gain = 997.035
+Finished RTL Elaboration : Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 1832.629 ; gain = 998.199
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:37 . Memory (MB): peak = 1844.520 ; gain = 997.035
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:34 ; elapsed = 00:00:38 . Memory (MB): peak = 1832.629 ; gain = 998.199
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:22 ; elapsed = 00:00:37 . Memory (MB): peak = 1844.520 ; gain = 997.035
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:34 ; elapsed = 00:00:38 . Memory (MB): peak = 1832.629 ; gain = 998.199
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.603 . Memory (MB): peak = 1844.520 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.476 . Memory (MB): peak = 1832.629 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 8 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc] for cell 'ARMWithPWM_i/processing_system7_0/inst'
-Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc] for cell 'ARMWithPWM_i/processing_system7_0/inst'
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
+Parsing XDC File [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc] for cell 'ARMWithPWM_i/processing_system7_0/inst'
+Finished Parsing XDC File [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc] for cell 'ARMWithPWM_i/processing_system7_0/inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_processing_system7_0_0/ARMWithPWM_processing_system7_0_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/ARMWithPWM_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc] for cell 'ARMWithPWM_i/axi_smc/inst/sc_ul/inst'
-WARNING: [Vivado 12-508] No pins matched 'get_pins -filter REF_PIN_NAME=~*CLR -of_objects [get_cells -hierarchical -filter {NAME =~ *si_checker_inst/*}]'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc:21]
-Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc] for cell 'ARMWithPWM_i/axi_smc/inst/sc_ul/inst'
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
+Parsing XDC File [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc] for cell 'ARMWithPWM_i/axi_smc/inst/sc_ul/inst'
+WARNING: [Vivado 12-508] No pins matched 'get_pins -filter REF_PIN_NAME=~*CLR -of_objects [get_cells -hierarchical -filter {NAME =~ *si_checker_inst/*}]'. [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc:21]
+Finished Parsing XDC File [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc] for cell 'ARMWithPWM_i/axi_smc/inst/sc_ul/inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/bd_0/ip/ip_0/bd_634f_sc_ul_0_cdc.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/ARMWithPWM_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/smartconnect.xdc] for cell 'ARMWithPWM_i/axi_smc/inst'
-Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/smartconnect.xdc] for cell 'ARMWithPWM_i/axi_smc/inst'
-Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0_board.xdc] for cell 'ARMWithPWM_i/rst_ps7_0_50M/U0'
-Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0_board.xdc] for cell 'ARMWithPWM_i/rst_ps7_0_50M/U0'
-Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc] for cell 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vc/inst'
-Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc] for cell 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vc/inst'
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
-Resolution: To avoid this warning, move constraints listed in [.Xil/ARMWithPWM_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc] for cell 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0'
-WARNING: [Vivado 12-584] No ports matched 'clk'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:1]
-CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:1]
-Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
-WARNING: [Vivado 12-584] No ports matched 'clk'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:2]
-CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:2]
-Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
-WARNING: [Vivado 12-584] No ports matched 'clk'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:3]
-CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports clk]'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:3]
-Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
-WARNING: [Vivado 12-584] No ports matched 'resetn'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:5]
-CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:5]
-Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
-WARNING: [Vivado 12-584] No ports matched 'resetn'. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:6]
-CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:6]
-Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
-CRITICAL WARNING: [Common 17-69] Command failed: Site cannot be assigned to more than one port [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:45]
-CRITICAL WARNING: [Common 17-69] Command failed: Site cannot be assigned to more than one port [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:47]
-CRITICAL WARNING: [Common 17-69] Command failed: Site cannot be assigned to more than one port [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc:49]
-Finished Parsing XDC File [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc] for cell 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0'
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/acquireToHDMI.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
+Parsing XDC File [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/smartconnect.xdc] for cell 'ARMWithPWM_i/axi_smc/inst'
+Finished Parsing XDC File [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_axi_smc_0/smartconnect.xdc] for cell 'ARMWithPWM_i/axi_smc/inst'
+Parsing XDC File [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0_board.xdc] for cell 'ARMWithPWM_i/rst_ps7_0_50M/U0'
+Finished Parsing XDC File [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_rst_ps7_0_50M_0/ARMWithPWM_rst_ps7_0_50M_0_board.xdc] for cell 'ARMWithPWM_i/rst_ps7_0_50M/U0'
+Parsing XDC File [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc] for cell 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vc/inst'
+Finished Parsing XDC File [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc] for cell 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vc/inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.gen/sources_1/bd/ARMWithPWM/ip/ARMWithPWM_acquireToHDMI_AXI_0_0/src/clk_wiz_0/clk_wiz_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/ARMWithPWM_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 INFO: [Timing 38-2] Deriving generated clocks
-Parsing XDC File [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc]
-Finished Parsing XDC File [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
+Parsing XDC File [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc]
+Finished Parsing XDC File [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/lab_4/acquireToHDMI.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/ARMWithPWM_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-Parsing XDC File [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/new/ePWMConstraint.xdc]
-Finished Parsing XDC File [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/new/ePWMConstraint.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.srcs/constrs_1/imports/new/ePWMConstraint.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
+Parsing XDC File [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/new/ePWMConstraint.xdc]
+Finished Parsing XDC File [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/new/ePWMConstraint.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.srcs/constrs_1/imports/new/ePWMConstraint.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/ARMWithPWM_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-Parsing XDC File [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1/dont_touch.xdc]
-Finished Parsing XDC File [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1/dont_touch.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1/dont_touch.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
+Parsing XDC File [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1/dont_touch.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1/dont_touch.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/ARMWithPWM_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ARMWithPWM_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/ARMWithPWM_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 INFO: [Project 1-1714] 3 XPM XDC files have been applied to the design.
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1844.520 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1832.629 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 1 instances were transformed.
   SRL16 => SRL16E: 1 instance 
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.084 . Memory (MB): peak = 1844.520 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.074 . Memory (MB): peak = 1832.629 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:29 ; elapsed = 00:00:56 . Memory (MB): peak = 1844.520 ; gain = 997.035
+Finished Constraint Validation : Time (s): cpu = 00:00:51 ; elapsed = 00:00:57 . Memory (MB): peak = 1832.629 ; gain = 998.199
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z010clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:29 ; elapsed = 00:00:56 . Memory (MB): peak = 1844.520 ; gain = 997.035
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:51 ; elapsed = 00:00:57 . Memory (MB): peak = 1832.629 ; gain = 998.199
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:29 ; elapsed = 00:00:57 . Memory (MB): peak = 1844.520 ; gain = 997.035
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:53 ; elapsed = 00:00:58 . Memory (MB): peak = 1832.629 ; gain = 998.199
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'acquireToHDMI_fsm'
 INFO: [Synth 8-802] inferred FSM for state register 'state_write_reg' in module 'acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI'
@@ -672,7 +656,7 @@ INFO: [Synth 8-3354] encoded FSM with state register 'state_write_reg' using enc
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_read_reg' using encoding 'sequential' in module 'enhancedPwm_AXI_slave_lite_v1_0_S00_AXI'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:31 ; elapsed = 00:01:00 . Memory (MB): peak = 1844.520 ; gain = 997.035
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:55 ; elapsed = 00:01:02 . Memory (MB): peak = 1832.629 ; gain = 998.199
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -697,7 +681,7 @@ WARNING: [Synth 8-3332] Sequential element (BSR_OUT_DFF[0].FDRE_BSR) is unused a
 WARNING: [Synth 8-3332] Sequential element (ACTIVE_LOW_BSR_OUT_DFF[0].FDRE_BSR_N) is unused and will be removed from module proc_sys_reset.
 WARNING: [Synth 8-3332] Sequential element (PR_OUT_DFF[0].FDRE_PER) is unused and will be removed from module proc_sys_reset.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:46 ; elapsed = 00:01:31 . Memory (MB): peak = 1844.520 ; gain = 997.035
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:24 ; elapsed = 00:01:32 . Memory (MB): peak = 1832.629 ; gain = 998.199
 ---------------------------------------------------------------------------------
  Sort Area is  x_SIGNED32_0 : 0 0 : 1937 1937 : Used 1 time 0
  Sort Area is  x_SIGNED32_2 : 0 0 : 1937 1937 : Used 1 time 0
@@ -708,19 +692,19 @@ Start Applying XDC Timing Constraints
 INFO: [Synth 8-5578] Moved timing constraint from pin 'ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vc/inst/clk_in1' to pin 'ARMWithPWM_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O'
 INFO: [Synth 8-5819] Moved 1 constraints on hierarchical pins to their respective driving/loading pins
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:51 ; elapsed = 00:01:43 . Memory (MB): peak = 2098.102 ; gain = 1250.617
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:35 ; elapsed = 00:01:44 . Memory (MB): peak = 2073.902 ; gain = 1239.473
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:52 ; elapsed = 00:01:47 . Memory (MB): peak = 2163.395 ; gain = 1315.910
+Finished Timing Optimization : Time (s): cpu = 00:01:38 ; elapsed = 00:01:48 . Memory (MB): peak = 2140.066 ; gain = 1305.637
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:53 ; elapsed = 00:01:48 . Memory (MB): peak = 2163.395 ; gain = 1315.910
+Finished Technology Mapping : Time (s): cpu = 00:01:40 ; elapsed = 00:01:50 . Memory (MB): peak = 2140.066 ; gain = 1305.637
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -738,37 +722,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:56 ; elapsed = 00:01:54 . Memory (MB): peak = 2377.551 ; gain = 1530.066
+Finished IO Insertion : Time (s): cpu = 00:01:46 ; elapsed = 00:01:56 . Memory (MB): peak = 2353.312 ; gain = 1518.883
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:56 ; elapsed = 00:01:54 . Memory (MB): peak = 2377.551 ; gain = 1530.066
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:46 ; elapsed = 00:01:56 . Memory (MB): peak = 2353.312 ; gain = 1518.883
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:56 ; elapsed = 00:01:55 . Memory (MB): peak = 2377.551 ; gain = 1530.066
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:46 ; elapsed = 00:01:56 . Memory (MB): peak = 2353.312 ; gain = 1518.883
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:56 ; elapsed = 00:01:55 . Memory (MB): peak = 2377.551 ; gain = 1530.066
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:46 ; elapsed = 00:01:56 . Memory (MB): peak = 2353.312 ; gain = 1518.883
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:56 ; elapsed = 00:01:55 . Memory (MB): peak = 2377.551 ; gain = 1530.066
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:46 ; elapsed = 00:01:56 . Memory (MB): peak = 2353.312 ; gain = 1518.883
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:56 ; elapsed = 00:01:55 . Memory (MB): peak = 2377.551 ; gain = 1530.066
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:46 ; elapsed = 00:01:56 . Memory (MB): peak = 2353.312 ; gain = 1518.883
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -796,14 +780,14 @@ Report Cell Usage:
 +------+-----------+------+
 |1     |BIBUF      |   130|
 |2     |BUFG       |     4|
-|3     |CARRY4     |   125|
+|3     |CARRY4     |   122|
 |4     |DSP48E1    |     3|
-|5     |LUT1       |   109|
-|6     |LUT2       |   272|
-|7     |LUT3       |   132|
-|8     |LUT4       |   385|
-|9     |LUT5       |   286|
-|10    |LUT6       |   581|
+|5     |LUT1       |    98|
+|6     |LUT2       |   241|
+|7     |LUT3       |   133|
+|8     |LUT4       |   384|
+|9     |LUT5       |   302|
+|10    |LUT6       |   606|
 |11    |MMCME2_ADV |     1|
 |12    |OSERDESE2  |     8|
 |14    |PS7        |     1|
@@ -818,31 +802,30 @@ Report Cell Usage:
 |23    |OBUFDS     |     4|
 +------+-----------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:56 ; elapsed = 00:01:55 . Memory (MB): peak = 2377.551 ; gain = 1530.066
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:46 ; elapsed = 00:01:56 . Memory (MB): peak = 2353.312 ; gain = 1518.883
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 79027 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:31 ; elapsed = 00:01:46 . Memory (MB): peak = 2377.551 ; gain = 1530.066
-Synthesis Optimization Complete : Time (s): cpu = 00:00:56 ; elapsed = 00:01:55 . Memory (MB): peak = 2377.551 ; gain = 1530.066
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:03 ; elapsed = 00:01:47 . Memory (MB): peak = 2353.312 ; gain = 1518.883
+Synthesis Optimization Complete : Time (s): cpu = 00:01:46 ; elapsed = 00:01:57 . Memory (MB): peak = 2353.312 ; gain = 1518.883
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.056 . Memory (MB): peak = 2377.551 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 136 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.053 . Memory (MB): peak = 2353.312 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 133 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 WARNING: [Opt 31-32] Removing redundant IBUF since it is not being driven by a top-level port. ARMWithPWM_i/acquireToHDMI_AXI_0/U0/acquireToHDMI_AXI_slave_lite_v1_0_S00_AXI_inst/acquireToHDMI_inst/dp/vc/inst/clkin1_ibufg 
 Resolution: The tool has removed redundant IBUF. To resolve this warning, check for redundant IBUF in the input design.
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2387.711 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2363.637 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 1 instances were transformed.
   SRL16 => SRL16E: 1 instance 
 
-Synth Design complete | Checksum: 42d15e58
+Synth Design complete | Checksum: 3171d00d
 INFO: [Common 17-83] Releasing license: Vivado_Synthesis
-237 Infos, 121 Warnings, 8 Critical Warnings and 0 Errors encountered.
+236 Infos, 119 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:01:01 ; elapsed = 00:02:06 . Memory (MB): peak = 2387.734 ; gain = 1762.566
-INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 2387.734 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'C:/Users/harba/Classes/DigitalDesign/lab_6/ADDLab6/ADDLab6/ADDLab5.runs/synth_1/ARMWithPWM_wrapper.dcp' has been generated.
+synth_design: Time (s): cpu = 00:01:53 ; elapsed = 00:02:08 . Memory (MB): peak = 2363.637 ; gain = 1750.316
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 2363.637 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/ADDLab6/ADDLab6.runs/synth_1/ARMWithPWM_wrapper.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file ARMWithPWM_wrapper_utilization_synth.rpt -pb ARMWithPWM_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 18:06:47 2026...
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  2 14:03:56 2026...

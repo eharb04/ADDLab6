@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-| Date         : Mon Nov 30 18:06:47 2026
-| Host         : Jimmy running 64-bit major release  (build 9200)
+| Date         : Wed Dec  2 14:03:56 2026
+| Host         : ECO_Laptop running 64-bit major release  (build 9200)
 | Command      : report_utilization -file ARMWithPWM_wrapper_utilization_synth.rpt -pb ARMWithPWM_wrapper_utilization_synth.pb
 | Design       : ARMWithPWM_wrapper
 | Device       : xc7z010clg400-1
@@ -31,8 +31,8 @@ Table of Contents
 +----------------------------+------+-------+------------+-----------+-------+
 |          Site Type         | Used | Fixed | Prohibited | Available | Util% |
 +----------------------------+------+-------+------------+-----------+-------+
-| Slice LUTs*                | 1425 |     0 |          0 |     17600 |  8.10 |
-|   LUT as Logic             | 1385 |     0 |          0 |     17600 |  7.87 |
+| Slice LUTs*                | 1444 |     0 |          0 |     17600 |  8.20 |
+|   LUT as Logic             | 1404 |     0 |          0 |     17600 |  7.98 |
 |   LUT as Memory            |   40 |     0 |          0 |      6000 |  0.67 |
 |     LUT as Distributed RAM |    0 |     0 |            |           |       |
 |     LUT as Shift Register  |   40 |     0 |            |           |       |
@@ -157,14 +157,14 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 |  Ref Name  | Used |  Functional Category |
 +------------+------+----------------------+
 | FDRE       | 1047 |         Flop & Latch |
-| LUT6       |  581 |                  LUT |
-| LUT4       |  385 |                  LUT |
-| LUT5       |  286 |                  LUT |
-| LUT2       |  272 |                  LUT |
-| LUT3       |  132 |                  LUT |
+| LUT6       |  606 |                  LUT |
+| LUT4       |  384 |                  LUT |
+| LUT5       |  302 |                  LUT |
+| LUT2       |  241 |                  LUT |
+| LUT3       |  133 |                  LUT |
 | BIBUF      |  130 |                   IO |
-| CARRY4     |  125 |           CarryLogic |
-| LUT1       |  109 |                  LUT |
+| CARRY4     |  122 |           CarryLogic |
+| LUT1       |   98 |                  LUT |
 | FDCE       |   42 |         Flop & Latch |
 | SRL16E     |   40 |   Distributed Memory |
 | IBUF       |   20 |                   IO |

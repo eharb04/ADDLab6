@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/harba/Classes/DigitalDesign/lab_5/vitisWorkspace/ePWM_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/ttcps/src
+# Install script for directory: C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/vitisWorkspace/ePWM_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/ttcps/src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,6 +40,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/harba/Classes/DigitalDesign/lab_5/vitisWorkspace/ePWM_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/ttcps/src/install_local_manifest.txt"
+  file(WRITE "C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/vitisWorkspace/ePWM_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/ttcps/src/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

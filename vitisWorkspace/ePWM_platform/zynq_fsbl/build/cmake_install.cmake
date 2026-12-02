@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/harba/Classes/DigitalDesign/lab_5/vitisWorkspace/ePWM_platform/zynq_fsbl
+# Install script for directory: C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/vitisWorkspace/ePWM_platform/zynq_fsbl
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,7 +40,7 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/harba/Classes/DigitalDesign/lab_5/vitisWorkspace/ePWM_platform/zynq_fsbl/build/install_local_manifest.txt"
+  file(WRITE "C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/vitisWorkspace/ePWM_platform/zynq_fsbl/build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -56,6 +56,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/harba/Classes/DigitalDesign/lab_5/vitisWorkspace/ePWM_platform/zynq_fsbl/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "C:/Users/ethan/Desktop/ADD/Labs/ADDLab6/vitisWorkspace/ePWM_platform/zynq_fsbl/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
